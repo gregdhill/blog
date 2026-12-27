@@ -7,7 +7,7 @@
 {{- end }}
 <div class="hero">
   <h1><span>Gregory</span> <span>Hill</span></h1>
-  <img src="{{ $img.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="(max-width: 800px) 116vw, min(62vw, 96vh)" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="Illustrated portrait of {{ site.Params.name }}" fetchpriority="high">
+  <img src="{{ $img.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="(max-width: 800px) and (orientation: portrait) 116vw, min(62vw, 96vh)" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="Illustrated portrait of {{ site.Params.name }}" fetchpriority="high">
   <div>
     <p><strong>{{ site.Params.role }}</strong></p>
   </div>
