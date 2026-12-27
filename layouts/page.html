@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{- $post := eq .Section "posts" }}
+<article>
+  <header class="title">
+    <h1{{ if $post }} style="view-transition-name:{{ .File.UniqueID | printf "p%s" }}"{{ end }}>{{ .Title }}</h1>
+    {{- if $post }}
+    <p>
+      <span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>, {{ .ReadingTime }} minute read</span>
+      {{- range .GetTerms "tags" }} <a href="{{ .RelPermalink }}">{{ .Data.Term }}</a>{{ end }}
+    </p>
+    {{- end }}
+  </header>
+  <div class="band read">
+    {{- if and $post (gt (len (findRE `<h[12][ >]` .Content)) 2) }}
+    <aside><nav aria-label="On this page">{{ .TableOfContents }}</nav></aside>
+    {{- end }}
+    <div class="prose{{ if not $post }} entries{{ end }}">{{ .Content }}</div>
+  </div>
+</article>
+{{- if and $post (or .PrevInSection .NextInSection) }}
+<nav class="band turn" aria-label="More posts">
+  {{- with .PrevInSection }}<a href="{{ .RelPermalink }}"><span>Older</span> {{ .Title }}</a>{{ end }}
+  {{- with .NextInSection }}<a class="next" href="{{ .RelPermalink }}"><span>Newer</span> {{ .Title }}</a>{{ end }}
+</nav>
+{{- end }}
+{{ end }}

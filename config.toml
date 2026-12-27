@@ -1,42 +1,60 @@
-# empty url and relative needed for ipfs
-baseurl = ""
-relativeurls = true
-languageCode = "en-us"
-theme = "nonagon"
+baseURL = "https://gregdhill.xyz/"
+# relative links keep the site browsable from any path, which ipfs needs
+relativeURLs = true
+locale = "en-gb"
+title = "Gregory Hill"
 
-[Params]
+# posts link to each tag, but there is no page listing them all
+disableKinds = ["taxonomy"]
+
+[taxonomies]
+tag = "tags"
+
+[params]
 name = "Gregory Hill"
-github = "https://github.com/gregdhill"
-twitter = "https://twitter.com/gregorydhill"
-scholar = "https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&hl=en"
+role = "Head of Engineering at Distributed Crafts."
 image = "profile.jpg"
-description = "Interested in Blockchains, Cryptography and Distributed Systems."
-keywords = "computer, security, ethical hacker, researcher, inventor, abertay, dundee, edinburgh, machine learning, mathematics, cryptography, blockchains, reverse engineering, linux, programming, scotland, greg hill"
 
-[[Params.Home.Links]]
-url = "posts"
-icon = "fa-archive"
-
-[[Params.Home.Links]]
-url = "tags"
-icon = "fa-tag"
-
-[[Params.Home.Links]]
-url = "projects"
-icon = "fa-file"
-
-[[Params.Social.Links]]
+[[params.social]]
+name = "GitHub"
 url = "https://github.com/gregdhill"
-icon = "fa-github"
 
-[[Params.Social.Links]]
+[[params.social]]
+name = "Twitter"
 url = "https://twitter.com/gregorydhill"
-icon = "fa-twitter"
 
-[[Params.Social.Links]]
+[[params.social]]
+name = "Google Scholar"
 url = "https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&hl=en"
-icon = "fa-graduation-cap"
 
-# needed for bitcoin github snippets
+[[menus.main]]
+name = "AI"
+pageRef = "/ai"
+weight = 1
+
+[[menus.main]]
+name = "Writing"
+pageRef = "/posts"
+weight = 2
+
+[[menus.main]]
+name = "Projects"
+pageRef = "/projects"
+weight = 3
+
+# the polkadot governance post is unfinished and has never been published:
+# remove the files line to include it
+[[module.mounts]]
+source = "content"
+target = "content"
+files = ["! posts/polkadot/**"]
+
 [markup.goldmark.renderer]
 unsafe = true
+
+[markup.highlight]
+noClasses = false
+
+[markup.tableOfContents]
+startLevel = 1
+endLevel = 2

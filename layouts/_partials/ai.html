@@ -1,0 +1,15 @@
+{{- /* AI projects, newest first. Context: a page collection. */ -}}
+<ul class="ai">
+  {{- range .ByDate.Reverse }}
+  {{- $cover := .Resources.Get "cover.jpg" }}
+  <li>
+    <div class="cover"><img src="{{ ($cover.Process "webp q86").RelPermalink }}" width="{{ $cover.Width }}" height="{{ $cover.Height }}" alt="" loading="lazy"></div>
+    <div class="about">
+      <h3><a href="{{ .Params.link }}">{{ .Title }}</a></h3>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+      {{ .Content }}
+      <span class="go" aria-hidden="true">{{ .Params.action }}</span>
+    </div>
+  </li>
+  {{- end }}
+</ul>

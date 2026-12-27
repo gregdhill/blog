@@ -1,0 +1,4 @@
+{{ define "main" }}
+<div class="title"><h1>{{ if eq .Section "posts" }}Writing{{ else }}{{ .Title }}{{ end }}</h1></div>
+<div class="band">{{ partial "post-list.html" .RegularPagesRecursive }}</div>
+{{ end }}

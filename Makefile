@@ -1,6 +1,6 @@
-.PHONY: theme
-theme:
-	git submodule update --init themes/nonagon
+.PHONY: serve
+serve:
+	hugo server
 
 .PHONY: deploy
 deploy:

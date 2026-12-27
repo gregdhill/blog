@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{- $src := resources.Get "img/portrait.png" }}
+{{- $img := $src.Process "resize 1448x webp q86" }}
+{{- $set := slice }}
+{{- range slice 700 1000 1448 }}
+  {{- $set = $set | append (printf "%s %dw" ($src.Process (printf "resize %dx webp q86" .)).RelPermalink .) }}
+{{- end }}
+<div class="hero">
+  <h1><span>Gregory</span> <span>Hill</span></h1>
+  <img src="{{ $img.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="(max-width: 800px) 116vw, min(62vw, 96vh)" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="Illustrated portrait of {{ site.Params.name }}" fetchpriority="high">
+  <div>
+    <p><strong>{{ site.Params.role }}</strong></p>
+  </div>
+</div>
+<div class="sheet">
+  {{- with site.GetPage "/ai" }}
+  <section class="band">
+    <header><h2>{{ .Title }}</h2>{{ if gt (len .Pages) 2 }}<a href="{{ .RelPermalink }}">All {{ len .Pages }}</a>{{ end }}</header>
+    {{ partial "ai.html" (first 2 .Pages.ByDate.Reverse) }}
+  </section>
+  {{- end }}
+  {{- $posts := where site.RegularPages "Section" "posts" }}
+  <section class="band">
+    <header><h2>Writing</h2><a href="{{ "posts/" | relURL }}">All {{ len $posts }} posts</a></header>
+    {{ partial "post-list.html" (first 8 $posts.ByDate.Reverse) }}
+  </section>
+  {{- with site.GetPage "/projects" }}
+  <section class="band">
+    <header><h2>Projects</h2><a href="{{ .RelPermalink }}">About each project</a></header>
+    <ul class="projects">
+      {{- /* each project is an h3 link and a paragraph, shown here by its first sentence */ -}}
+      {{- range findRESubmatch `(?s)<h3[^>]*>(.*?)</h3>\s*<p>(.*?)</p>` .Content }}
+      <li><h3>{{ index . 1 | safeHTML }}</h3><p>{{ index (findRE `(?s)^.*?\.(?:\s|$)` (index . 2 | plainify | htmlUnescape) 1) 0 }}</p></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>
+{{ end }}

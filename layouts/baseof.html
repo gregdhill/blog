@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- $desc := site.Params.role }}
+  {{- if and .IsPage .Summary }}{{ $desc = .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 200 }}{{ end }}
+  <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Params.name }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <meta name="author" content="{{ site.Params.name }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Params.name }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:type" content="{{ if eq .Section "posts" }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ site.Params.image | absURL }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.Params.name }}" href="{{ "posts/index.xml" | relURL }}">
+  <link rel="preload" as="font" type="font/woff2" href="{{ "fonts/host-grotesk-latin-wght-normal.woff2" | relURL }}" crossorigin>
+  {{- with resources.Get "css/site.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}">
+  {{- end }}
+  {{- if .Params.katex }}{{ partial "katex.html" . }}{{ end }}
+</head>
+<body{{ if .IsHome }} class="home"{{ end }}>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="mark{{ if .IsHome }} hide{{ end }}" href="{{ "/" | relURL }}"{{ if .IsHome }} aria-current="page" tabindex="-1"{{ end }}>{{ site.Params.name }}</a>
+    <nav aria-label="Main">
+      {{- $here := . }}
+      {{- range site.Menus.main }}
+      <a href="{{ .URL }}"{{ if or ($here.IsMenuCurrent "main" .) (and .Page (.Page.IsAncestor $here)) }} aria-current="true"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+    </nav>
+  </header>
+  <main id="main">{{ block "main" . }}{{ end }}</main>
+  <footer>
+    <nav aria-label="Elsewhere">
+      {{- range site.Params.social }}
+      <a href="{{ .url }}" rel="me">{{ .name }}</a>
+      {{- end }}
+      <a href="{{ "posts/index.xml" | relURL }}">RSS</a>
+    </nav>
+  </footer>
+</body>
+</html>

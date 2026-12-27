@@ -1,0 +1,15 @@
+{{- /* Posts, newest first, with the year shown once. Context: a page collection. */ -}}
+<ul class="posts">
+  {{- $year := "" }}
+  {{- range .ByDate.Reverse }}
+  {{- $y := .Date.Format "2006" }}
+  <li>
+    <a href="{{ .RelPermalink }}">
+      <span class="year">{{ if ne $y $year }}{{ $y }}{{ end }}</span>
+      <span class="name" style="view-transition-name:{{ .File.UniqueID | printf "p%s" }}">{{ .Title }}</span>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan" }}</time>
+    </a>
+  </li>
+  {{- $year = $y }}
+  {{- end }}
+</ul>
