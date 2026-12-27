@@ -2,122 +2,120 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/</loc>
+    <loc>https://gregdhill.xyz/ai/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://gregdhill.xyz/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://gregdhill.xyz/posts/</loc>
     <lastmod>2021-05-09T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/</loc>
+    <loc>https://gregdhill.xyz/posts/scalable-slashing/</loc>
     <lastmod>2021-05-09T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/scalable-slashing/</loc>
-    <lastmod>2021-05-09T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/posts/cosmos-sdk-vs-substrate/</loc>
+    <loc>https://gregdhill.xyz/posts/cosmos-sdk-vs-substrate/</loc>
     <lastmod>2021-02-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/key-management/</loc>
+    <loc>https://gregdhill.xyz/posts/key-management/</loc>
     <lastmod>2020-12-31T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/bitcoin/bip47/</loc>
+    <loc>https://gregdhill.xyz/posts/bitcoin/bip47/</loc>
     <lastmod>2020-12-05T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/bitcoin/</loc>
+    <loc>https://gregdhill.xyz/tags/bitcoin/</loc>
     <lastmod>2020-12-05T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/</loc>
-    <lastmod>2020-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>/posts/bitcoin/ledger-js/</loc>
+    <loc>https://gregdhill.xyz/posts/bitcoin/ledger-js/</loc>
     <lastmod>2020-07-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/typescript/</loc>
+    <loc>https://gregdhill.xyz/tags/typescript/</loc>
     <lastmod>2020-07-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/cosmos/interchain/</loc>
+    <loc>https://gregdhill.xyz/posts/cosmos/interchain/</loc>
     <lastmod>2020-05-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/dual-boot/</loc>
+    <loc>https://gregdhill.xyz/posts/dual-boot/</loc>
     <lastmod>2020-04-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/bitcoin/eli5-difficulty/</loc>
+    <loc>https://gregdhill.xyz/posts/bitcoin/eli5-difficulty/</loc>
     <lastmod>2020-04-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/ethereum/ens-ipfs/</loc>
+    <loc>https://gregdhill.xyz/posts/ethereum/ens-ipfs/</loc>
     <lastmod>2020-04-11T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/ethereum/</loc>
+    <loc>https://gregdhill.xyz/tags/ethereum/</loc>
     <lastmod>2020-04-11T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/ipfs/</loc>
+    <loc>https://gregdhill.xyz/tags/ipfs/</loc>
     <lastmod>2020-04-11T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/bitcoin/docker/</loc>
+    <loc>https://gregdhill.xyz/posts/bitcoin/docker/</loc>
     <lastmod>2020-04-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/docker/</loc>
+    <loc>https://gregdhill.xyz/tags/docker/</loc>
     <lastmod>2020-04-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/ink/</loc>
+    <loc>https://gregdhill.xyz/tags/ink/</loc>
     <lastmod>2020-04-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/rust/</loc>
+    <loc>https://gregdhill.xyz/tags/rust/</loc>
     <lastmod>2020-04-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/substrate/</loc>
+    <loc>https://gregdhill.xyz/tags/substrate/</loc>
     <lastmod>2020-04-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/substrate/introduction/</loc>
+    <loc>https://gregdhill.xyz/posts/substrate/introduction/</loc>
     <lastmod>2020-04-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/solidity/</loc>
+    <loc>https://gregdhill.xyz/tags/solidity/</loc>
     <lastmod>2020-04-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/ethereum/proxy-contracts/</loc>
+    <loc>https://gregdhill.xyz/posts/ethereum/proxy-contracts/</loc>
     <lastmod>2020-04-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/conferences/</loc>
+    <loc>https://gregdhill.xyz/tags/conferences/</loc>
     <lastmod>2020-03-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/travel/hyperledger_gf_2020/</loc>
+    <loc>https://gregdhill.xyz/posts/travel/hyperledger_gf_2020/</loc>
     <lastmod>2020-03-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/travel/</loc>
+    <loc>https://gregdhill.xyz/tags/travel/</loc>
     <lastmod>2020-03-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/c&#43;&#43;/</loc>
+    <loc>https://gregdhill.xyz/tags/c&#43;&#43;/</loc>
     <lastmod>2019-12-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/bitcoin/pow_explained/</loc>
+    <loc>https://gregdhill.xyz/posts/bitcoin/pow_explained/</loc>
     <lastmod>2019-12-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/rust/table-tests/</loc>
+    <loc>https://gregdhill.xyz/posts/rust/table-tests/</loc>
     <lastmod>2019-10-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/ethereum/erc-tokens/</loc>
+    <loc>https://gregdhill.xyz/posts/ethereum/erc-tokens/</loc>
     <lastmod>2019-10-05T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/ethereum/dao/</loc>
+    <loc>https://gregdhill.xyz/posts/ethereum/dao/</loc>
     <lastmod>2019-09-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/ethereum/rlp-encoding/</loc>
+    <loc>https://gregdhill.xyz/posts/ethereum/rlp-encoding/</loc>
     <lastmod>2019-09-15T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/travel/ipfs_camp_2019/</loc>
+    <loc>https://gregdhill.xyz/posts/travel/ipfs_camp_2019/</loc>
     <lastmod>2019-07-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/go/</loc>
+    <loc>https://gregdhill.xyz/tags/go/</loc>
     <lastmod>2019-04-27T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/tags/kubernetes/</loc>
+    <loc>https://gregdhill.xyz/tags/kubernetes/</loc>
     <lastmod>2019-04-27T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/go/kubernetes/</loc>
+    <loc>https://gregdhill.xyz/posts/go/kubernetes/</loc>
     <lastmod>2019-04-27T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/posts/cryptoknight/</loc>
+    <loc>https://gregdhill.xyz/posts/cryptoknight/</loc>
     <lastmod>2018-10-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>/categories/</loc>
-  </url><url>
-    <loc>/projects/</loc>
+    <loc>https://gregdhill.xyz/projects/</loc>
   </url>
 </urlset>

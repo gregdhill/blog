@@ -1,209 +1,164 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Posts on </title>
-    <link>/posts/</link>
-    <description>Recent content in Posts on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sun, 09 May 2021 00:00:00 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Scalable Stake Slashing</title>
-      <link>/posts/scalable-slashing/</link>
-      <pubDate>Sun, 09 May 2021 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/scalable-slashing/</guid>
-      <description>Based on the paper titled Scalable Reward Distribution on the Ethereum Blockchain, we can derive an algorithm for proportionally slashing participants based on their stake. This is useful for nomination in Proof-of-Stake since a misbehaving validator can affect a broad number of participants.</description>
-    </item>
-    
-    <item>
-      <title>Cosmos SDK vs Substrate</title>
-      <link>/posts/cosmos-sdk-vs-substrate/</link>
-      <pubDate>Sun, 28 Feb 2021 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/cosmos-sdk-vs-substrate/</guid>
-      <description>Innovative blockchain architectures are poised to address fundamental issues such as scalability, usability and interoperability. Furthermore, several state-of-the-art frameworks under development abstracts common infrastructure such as networking and consensus. This enables developers to focus on the core business logic of their application without re-inventing the wheel.
-In this post I will compare two of the most popular blockchain development tool-kits, the Cosmos SDK (Tendermint Core) and Substrate. Both projects are designed to extract the application&amp;rsquo;s State Transition Function (STF) into reusable modules, but additional features are included within their standard libraries.</description>
-    </item>
-    
-    <item>
-      <title>Online Key Management</title>
-      <link>/posts/key-management/</link>
-      <pubDate>Thu, 31 Dec 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/key-management/</guid>
-      <description>I was recently looking into key management for the BTC-Parachain and associated client software. Like similar software - namely Proof-of-Stake (PoS) validators or arbitrage keepers - they are designed to run autonomously 24/7 with unrestricted access to private keys for signing. In my effort to understand best-practices I decided to compare approaches across the industry.</description>
-    </item>
-    
-    <item>
-      <title>BIP47: TL;DR</title>
-      <link>/posts/bitcoin/bip47/</link>
-      <pubDate>Sat, 05 Dec 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/bip47/</guid>
-      <description>Reusable payment codes simplify identity management without loss of privacy.</description>
-    </item>
-    
-    <item>
-      <title>LedgerJS</title>
-      <link>/posts/bitcoin/ledger-js/</link>
-      <pubDate>Sat, 25 Jul 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/ledger-js/</guid>
-      <description>A hardware wallet is a specialized physical device used to store (and derive) your private keys. Some of the most popular products are developed by Ledger and you may be familiar with the Nano series. They support developing custom applications in C (for now, but Rust is coming) and the active library is well stocked, both Bitcoin and Ethereum have dedicated applications. To build on top of these we need to speak through the application protocol data unit (APDU) - for which Bitcoin has a technical specification.</description>
-    </item>
-    
-    <item>
-      <title>Interchain Standards</title>
-      <link>/posts/cosmos/interchain/</link>
-      <pubDate>Mon, 25 May 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/cosmos/interchain/</guid>
-      <description>The Inter-Blockchain Communication (IBC) protocol is an architecture designed for Cosmos to allow participating processes to share state. Each module is a deterministic process, such as a replicated state machine with fast transaction finality. Unlike sharded architectures (such as Polkadot), IBC does not provide pooled security.
-The specification builds on several assumptions to reason about the capabilities of the protocol. For instance, it assumes fast finality for any adopted consensus mechanism - Tendermint &amp;amp; GRANDPA are two such examples.</description>
-    </item>
-    
-    <item>
-      <title>Dual Booting Windows &amp; Arch Linux</title>
-      <link>/posts/dual-boot/</link>
-      <pubDate>Sat, 25 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/dual-boot/</guid>
-      <description>Having spent far too much time reinstalling my desktop this weekend, I thought it best to write up the process.
-Before continuing, boot into the machine&amp;rsquo;s BIOS to enable UEFI booting and disable Secure Boot.
-Windows 10  Download the latest image and install it on a flash drive. Ensure that the machine boots with this flash drive in UEFI mode. Follow the wizard and delete all existing partitions. Create a new partition for Windows, leaving suitable unallocated space for Linux.</description>
-    </item>
-    
-    <item>
-      <title>ELI5: Bitcoin Difficulty</title>
-      <link>/posts/bitcoin/eli5-difficulty/</link>
-      <pubDate>Mon, 13 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/eli5-difficulty/</guid>
-      <description>In Bitcoin, difficulty is the measure of how hard it is to mine a block. To ensure constant output, this rate is adjusted every 2016 blocks - anticipating block production to take around ten minutes, we can expect recalculation every two weeks. If more blocks are produced than expected then the difficulty is increased, otherwise it is lowered.
-The following formulae can be used to calculate the difficulty rate for any given height - substituting an expected average of 600 seconds (10 minutes) and a base difficulty (introduced at genesis) of 1.</description>
-    </item>
-    
-    <item>
-      <title>ENS &amp; IPFS</title>
-      <link>/posts/ethereum/ens-ipfs/</link>
-      <pubDate>Sat, 11 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/ethereum/ens-ipfs/</guid>
-      <description>By utilizing the Ethereum Name Service (ENS) for resolution and the Interplanetary File System (IPFS) for content hosting it is possible to decentralize a static website while retaining the predictable URL.
-My primary setup leverages GitHub pages to host a blog compiled with Hugo - linked to my domain name. Whenever I want to publish a change, I build the latest website from my markdown content using my custom theme and push it to a separate branch in my personal repository.</description>
-    </item>
-    
-    <item>
-      <title>Containerizing Bitcoin</title>
-      <link>/posts/bitcoin/docker/</link>
-      <pubDate>Fri, 10 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/docker/</guid>
-      <description>There are over 500,000 lines of code in Bitcoin Core, roughly 70% of which is pure C++. Compile times vary, but if you just want to get a node up and running, docker is the easiest way to go. Here&amp;rsquo;s something I prepared earlier&amp;hellip;
-Courtesy of the official docs, there are only four commands to run which build bitcoind, bitcoin-cli and bitcoin-qt. The dependencies are clearly outlined for different architectures - including OSx, Windows and Unix flavours - but in my Dockerfile I have chosen to extend Ubuntu.</description>
-    </item>
-    
-    <item>
-      <title>Substrate &amp; Ink</title>
-      <link>/posts/substrate/introduction/</link>
-      <pubDate>Wed, 08 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/substrate/introduction/</guid>
-      <description>To interact with Polkadot, there are three envisioned development trajectories; a parachain implements it&amp;rsquo;s own runtime logic (think custom sidechain), a parathread is similar but only produces a block when absolutely necessary to update the relay chain, and a smart contract can run atop any chain with the correct execution environment. Substrate enables the former methodology based on a modular architecture with pluggable consensus and Parity maintain an embedded Domain Specific Language (eDSL) atop Substrate for WASM smart contracts.</description>
-    </item>
-    
-    <item>
-      <title>Upgradable Proxy Contracts</title>
-      <link>/posts/ethereum/proxy-contracts/</link>
-      <pubDate>Mon, 06 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/ethereum/proxy-contracts/</guid>
-      <description>Smart contracts in Ethereum are immutable; once they have been included in a block they cannot be changed. This is a weird philosophy to adopt from a software engineering perspective. What if there are bugs in your code? Solidity has a plethora of known attacks which, given the economical value at risk, is troubling to say the least. However, we also do not want to interact with an unstable application that can be arbitrarily updated.</description>
-    </item>
-    
-    <item>
-      <title>Hyperledger Global Forum (2020)</title>
-      <link>/posts/travel/hyperledger_gf_2020/</link>
-      <pubDate>Wed, 25 Mar 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/travel/hyperledger_gf_2020/</guid>
-      <description>Since I am on lock-down due to the ongoing coronavirus pandemic I decided this would be a good time to write up some notes from my recent visit to Phoenix, Arizona. The conference lasted around four days, though I had some buffer around this for travel - with time to visit the local desert botanical gardens! Fortunately, it was still well attended despite the obvious health concerns but the Linux Foundation made every effort to accommodate guests.</description>
-    </item>
-    
-    <item>
-      <title>Proof of Work (Explained)</title>
-      <link>/posts/bitcoin/pow_explained/</link>
-      <pubDate>Sun, 22 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/pow_explained/</guid>
-      <description>So you&amp;rsquo;ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the core codebase written in C++ to understand how one can generate and include a block in the chain. Starting with the atomic unit of construction in this context, a block is a grouping of transactions that alter the state of the ledger. For example, a coinbase transaction may be included by a miner to collect a block reward.</description>
-    </item>
-    
-    <item>
-      <title>Table Driven Tests in Rust</title>
-      <link>/posts/rust/table-tests/</link>
-      <pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/rust/table-tests/</guid>
-      <description>One of my favorite ways to write tests in Go is with a table driven test. If you are unfamiliar with the concept check out the excellent post by Dave Cheney. If you need to unit test a component under a multitude of edge cases, then this is good technique to adopt. Anyway, I&amp;rsquo;m learning Rust in my spare time so I thought I&amp;rsquo;d best give it a go. Hopefully this will suffice, but if you think it could be improved please hit me up on twitter.</description>
-    </item>
-    
-    <item>
-      <title>ERC Token Standards</title>
-      <link>/posts/ethereum/erc-tokens/</link>
-      <pubDate>Sat, 05 Oct 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/ethereum/erc-tokens/</guid>
-      <description>You may be familiar with the concept of a Request for Comments (RFC) from a body such as the Internet Engineering Task Force (IETF). They are just technical documents that describe the specifications for a particular technology - HTTP/1.1 is described by RFC-2616 for instance. Application level standards in the Ethereum ecosystem are thus named accordingly, forming one possible part of an Ethereum Improvement Proposal (EIP). For more details on this, check out EIP-1.</description>
-    </item>
-    
-    <item>
-      <title>Decentralized Autonomous Organizations (DAO)</title>
-      <link>/posts/ethereum/dao/</link>
-      <pubDate>Sat, 28 Sep 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/ethereum/dao/</guid>
-      <description>In traditional governance systems, we rely upon human entities to enact policies on behalf of constituents. This may viewed as in contemporary politics or in the hierarchical structure of an enterprise. An historical issue however, is that it is not always possible to trust the judgement of those in charge. In economics, this is known as the principle-agent problem.
-A DAO is a form of self-enforcing protocol, typically modelled as a smart contract.</description>
-    </item>
-    
-    <item>
-      <title>Recursive Linear Prefix (RLP) Encoding</title>
-      <link>/posts/ethereum/rlp-encoding/</link>
-      <pubDate>Sun, 15 Sep 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/ethereum/rlp-encoding/</guid>
-      <description>I was recently tasked with developing a new encoding library for Hyperledger Burrow to further interoperability with the broader Ethereum ecosystem. Recursive Linear Prefix (RLP) is a data format used to store state in Ethereum, more precisely it is an algorithm for representing arbitrary data structures in binary form. Unlike other serialization techniques however, the output is position dependant in that recovering the original object requires knowledge of the input structure.</description>
-    </item>
-    
-    <item>
-      <title>IPFS Camp 2019 (June 27-30)</title>
-      <link>/posts/travel/ipfs_camp_2019/</link>
-      <pubDate>Sat, 06 Jul 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/travel/ipfs_camp_2019/</guid>
-      <description>I was extremely humbled to attend the first ever Interplanetary File System (IPFS) camp last week. It comprised approximately three days of tutorials, lectures and problem solving in the idyllic Campus La Mola, a short distance from Barcelona, Spain. There were roughly 150 attendees from around the globe who came together to discuss ideas for the distributed web, focusing on content addressable methods of data dissemination and persistence but expanding on higher level technologies which build upon these ideas.</description>
-    </item>
-    
-    <item>
-      <title>Let&#39;s Go Kubernetes</title>
-      <link>/posts/go/kubernetes/</link>
-      <pubDate>Sat, 27 Apr 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/go/kubernetes/</guid>
-      <description>Welcome to the first post from what will hopefully become a series on my adventures with Go! I&amp;rsquo;m really lucky to be able to experiment with some super awesome technologies which I will endeavour to write about more, so if you find this post helpful please let me know on twitter!
-If you&amp;rsquo;re new to Go, follow the getting started docs. You&amp;rsquo;ll also need to configure access to a Kubernetes cluster, or install Minikube - a single local node.</description>
-    </item>
-    
-    <item>
-      <title>Generating &amp; Modelling Cryptography</title>
-      <link>/posts/cryptoknight/</link>
-      <pubDate>Mon, 08 Oct 2018 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/cryptoknight/</guid>
-      <description>CryptoKnight is a framework I recently released which follows the methodology described in my publication for synthesizing a scalable dataset of cryptographic primitives to feed a unique Convolutional Neural Network. In effect, this allows us to generate and model a substantial amount of data to quickly identify cryptographic algorithms (such as AES, RSA, RC4, or MD5) in reference binary executables. By safely learning this statistical representation, malware analysts can efficiently compare it against crypto-ransomware samples in a controlled environment.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Posts on Gregory Hill</title>
+		<link>https://gregdhill.xyz/posts/</link>
+		<description>Recent content in Posts on Gregory Hill</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 09 May 2021 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gregdhill.xyz/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Scalable Stake Slashing</title>
+				<link>https://gregdhill.xyz/posts/scalable-slashing/</link>
+				<pubDate>Sun, 09 May 2021 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/scalable-slashing/</guid>
+				<description>Based on the paper titled Scalable Reward Distribution on the Ethereum Blockchain, we can derive an algorithm for proportionally slashing participants based on their stake. This is useful for nomination in Proof-of-Stake since a misbehaving validator can affect a broad number of participants.</description>
+			</item>
+			<item>
+				<title>Cosmos SDK vs Substrate</title>
+				<link>https://gregdhill.xyz/posts/cosmos-sdk-vs-substrate/</link>
+				<pubDate>Sun, 28 Feb 2021 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/cosmos-sdk-vs-substrate/</guid>
+				<description>&lt;p&gt;Innovative blockchain architectures are poised to address fundamental issues such as scalability, usability and interoperability. Furthermore, several state-of-the-art frameworks under development abstracts common infrastructure such as networking and consensus. This enables developers to focus on the core business logic of their application without re-inventing the wheel.&lt;/p&gt;&#xA;&lt;p&gt;In this post I will compare two of the most popular blockchain development tool-kits, the &lt;strong&gt;Cosmos SDK&lt;/strong&gt; (Tendermint Core) and &lt;strong&gt;Substrate&lt;/strong&gt;. Both projects are designed to extract the application&amp;rsquo;s State Transition Function (STF) into reusable modules, but additional features are included within their standard libraries.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Online Key Management</title>
+				<link>https://gregdhill.xyz/posts/key-management/</link>
+				<pubDate>Thu, 31 Dec 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/key-management/</guid>
+				<description>I was recently looking into key management for the BTC-Parachain and associated client software. Like similar software - namely Proof-of-Stake (PoS) validators or arbitrage keepers - they are designed to run autonomously 24/7 with unrestricted access to private keys for signing. In my effort to understand best-practices I decided to compare approaches across the industry.</description>
+			</item>
+			<item>
+				<title>BIP47: TL;DR</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/bip47/</link>
+				<pubDate>Sat, 05 Dec 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/bip47/</guid>
+				<description>Reusable payment codes simplify identity management without loss of privacy.</description>
+			</item>
+			<item>
+				<title>LedgerJS</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/ledger-js/</link>
+				<pubDate>Sat, 25 Jul 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/ledger-js/</guid>
+				<description>&lt;p&gt;A hardware wallet is a specialized physical device used to store (and &lt;a href=&#34;https://en.bitcoin.it/wiki/Deterministic_wallet&#34;&gt;derive&lt;/a&gt;) your private keys.&#xA;Some of the most popular products are developed by &lt;a href=&#34;https://www.ledger.com/&#34;&gt;Ledger&lt;/a&gt; and you may be familiar with the Nano series. They support developing&#xA;custom applications in C (for now, but Rust &lt;a href=&#34;https://github.com/LedgerHQ/rust-app-demo&#34;&gt;is coming&lt;/a&gt;) and the active library is well stocked, both&#xA;&lt;a href=&#34;https://github.com/LedgerHQ/app-bitcoin&#34;&gt;Bitcoin&lt;/a&gt; and &lt;a href=&#34;https://github.com/LedgerHQ/app-ethereum&#34;&gt;Ethereum&lt;/a&gt; have dedicated applications. To build on top of&#xA;these we need to speak through the application protocol data unit (APDU) - for which Bitcoin has a &lt;a href=&#34;https://blog.ledger.com/btchip-doc/bitcoin-technical-beta.html&#34;&gt;technical specification&lt;/a&gt;.&#xA;There are also some high-level libraries that simplify this task and in this post I will give an example of how we can use the JS/TS API to read your public keys&#xA;and sign a Bitcoin transaction.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Interchain Standards</title>
+				<link>https://gregdhill.xyz/posts/cosmos/interchain/</link>
+				<pubDate>Mon, 25 May 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/cosmos/interchain/</guid>
+				<description>&lt;p&gt;The &lt;a href=&#34;https://cosmos.network/ibc/&#34;&gt;Inter-Blockchain Communication (IBC) protocol&lt;/a&gt; is an architecture designed for Cosmos to allow participating processes to share state. Each module is a deterministic process, such as a replicated state machine with fast transaction finality. Unlike sharded architectures (such as Polkadot), IBC does not provide pooled security.&lt;/p&gt;&#xA;&lt;p&gt;The specification builds on several assumptions to reason about the capabilities of the protocol. For instance, it assumes&#xA;&lt;strong&gt;fast finality&lt;/strong&gt; for any adopted consensus mechanism - Tendermint &amp;amp; GRANDPA are two such examples. These processes should also&#xA;allow for &lt;strong&gt;cheaply-verifiable consensus transcripts&lt;/strong&gt; and basic &lt;strong&gt;key / value functionality&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Dual Booting Windows &amp; Arch Linux</title>
+				<link>https://gregdhill.xyz/posts/dual-boot/</link>
+				<pubDate>Sat, 25 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/dual-boot/</guid>
+				<description>&lt;p&gt;Having spent far too much time reinstalling my desktop this weekend, I thought it best to write up the process.&lt;/p&gt;&#xA;&lt;p&gt;Before continuing, boot into the machine&amp;rsquo;s BIOS to enable &lt;code&gt;UEFI&lt;/code&gt; booting and disable &lt;code&gt;Secure Boot&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h1 id=&#34;windows-10&#34;&gt;Windows 10&lt;/h1&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Download the &lt;a href=&#34;https://www.microsoft.com/en-gb/software-download/windows10&#34;&gt;latest image&lt;/a&gt; and install it on a flash drive.&lt;/li&gt;&#xA;&lt;li&gt;Ensure that the machine boots with this flash drive in UEFI mode.&lt;/li&gt;&#xA;&lt;li&gt;Follow the wizard and delete all existing partitions.&lt;/li&gt;&#xA;&lt;li&gt;Create a new partition for Windows, leaving suitable unallocated space for Linux.&lt;/li&gt;&#xA;&lt;li&gt;Wait for the installation to complete and then disable fast startup.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;create-efi-partition&#34;&gt;Create EFI Partition&lt;/h2&gt;&#xA;&lt;p&gt;The EFI partition created by Windows is 100MiB by default. To increase the size on a fresh install, drop into the command line (&lt;code&gt;Shift&lt;/code&gt; + &lt;code&gt;F10&lt;/code&gt;) before the partitioning step.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ELI5: Bitcoin Difficulty</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/eli5-difficulty/</link>
+				<pubDate>Mon, 13 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/eli5-difficulty/</guid>
+				<description>&lt;p&gt;In Bitcoin, difficulty is the measure of how hard it is to mine a block. To ensure constant output, this rate is adjusted every 2016 blocks - anticipating block production to take around ten minutes, we can expect recalculation every two weeks. If more blocks are produced than expected then the difficulty is increased, otherwise it is lowered.&lt;/p&gt;&#xA;&lt;p&gt;The following formulae can be used to calculate the difficulty rate for any given height - substituting an expected average of 600 seconds (10 minutes) and a base difficulty (introduced at genesis) of &lt;code&gt;1.0&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ENS &amp; IPFS</title>
+				<link>https://gregdhill.xyz/posts/ethereum/ens-ipfs/</link>
+				<pubDate>Sat, 11 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/ethereum/ens-ipfs/</guid>
+				<description>&lt;p&gt;By utilizing the &lt;a href=&#34;https://ens.domains/&#34;&gt;Ethereum Name Service (ENS)&lt;/a&gt; for resolution and the Interplanetary File System (IPFS) for content hosting it is possible to decentralize a static website while retaining the predictable URL.&lt;/p&gt;&#xA;&lt;p&gt;My primary setup leverages GitHub pages to host a blog compiled with &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt; - linked to my &lt;a href=&#34;https://greghill.io/&#34;&gt;domain name&lt;/a&gt;. Whenever I want to publish a change, I build the latest website from my markdown content using my &lt;a href=&#34;https://github.com/gregdhill/nonagon&#34;&gt;custom theme&lt;/a&gt; and push it to a separate branch in my &lt;a href=&#34;https://github.com/gregdhill/blog&#34;&gt;personal repository&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Containerizing Bitcoin</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/docker/</link>
+				<pubDate>Fri, 10 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/docker/</guid>
+				<description>&lt;p&gt;There are over 500,000 lines of code in Bitcoin Core, roughly 70% of which is pure C++. Compile times vary, but if you just want to get a node up and running, docker is the easiest way to go. Here&amp;rsquo;s something I prepared &lt;a href=&#34;https://github.com/gregdhill/bitcoin-docker&#34;&gt;earlier&lt;/a&gt;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Courtesy of the &lt;a href=&#34;https://github.com/bitcoin/bitcoin/blob/master/doc/build-unix.md#to-build&#34;&gt;official docs&lt;/a&gt;, there are only four commands to run which build &lt;code&gt;bitcoind&lt;/code&gt;, &lt;code&gt;bitcoin-cli&lt;/code&gt; and &lt;code&gt;bitcoin-qt&lt;/code&gt;. The dependencies are clearly outlined for different architectures - including OSx, Windows and Unix flavours - but in my Dockerfile I have chosen to extend Ubuntu. Checkout the repository linked above to build the image yourself or use &lt;code&gt;gregdhill/bitcoin:latest&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Substrate &amp; Ink</title>
+				<link>https://gregdhill.xyz/posts/substrate/introduction/</link>
+				<pubDate>Wed, 08 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/substrate/introduction/</guid>
+				<description>&lt;p&gt;To interact with Polkadot, there are three envisioned development trajectories; a parachain implements it&amp;rsquo;s own runtime logic (think custom sidechain), a parathread is similar but only produces a block when absolutely necessary to update the relay chain, and a smart contract can run atop any chain with the correct execution environment. Substrate enables the former methodology based on a modular architecture with pluggable consensus and Parity maintain an embedded Domain Specific Language (eDSL) atop Substrate for WASM smart contracts.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Upgradable Proxy Contracts</title>
+				<link>https://gregdhill.xyz/posts/ethereum/proxy-contracts/</link>
+				<pubDate>Mon, 06 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/ethereum/proxy-contracts/</guid>
+				<description>&lt;p&gt;Smart contracts in Ethereum are immutable; once they have been included in a block they cannot be changed. This is a weird philosophy to adopt from a software engineering perspective. What if there are bugs in your code? Solidity has a &lt;a href=&#34;https://consensys.github.io/smart-contract-best-practices/known_attacks/&#34;&gt;plethora of known attacks&lt;/a&gt; which, given the economical value at risk, is troubling to say the least. However, we also do not want to interact with an unstable application that can be arbitrarily updated.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hyperledger Global Forum (2020)</title>
+				<link>https://gregdhill.xyz/posts/travel/hyperledger_gf_2020/</link>
+				<pubDate>Wed, 25 Mar 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/travel/hyperledger_gf_2020/</guid>
+				<description>&lt;p&gt;Since I am on lock-down due to the ongoing coronavirus pandemic I decided this would be a good time to write up some notes from my recent visit to Phoenix, Arizona. The conference lasted around four days, though I had some buffer around this for travel - with time to visit the local desert botanical gardens! Fortunately, it was still well attended despite the obvious health concerns but the Linux Foundation made every effort to accommodate guests. The first two days were designated for talks and demonstrations, &amp;rsquo;ending&amp;rsquo; with a visit to the ironically named Corona ranch for dinner and drinks. The last two days were exclusively for technical workshops, with representation from most projects in the greenhouse.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Proof of Work (Explained)</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/pow_explained/</link>
+				<pubDate>Sun, 22 Dec 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/pow_explained/</guid>
+				<description>&lt;p&gt;So you&amp;rsquo;ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the&#xA;core codebase written in C++ to understand how one can generate and include a block in the chain. Starting with&#xA;the atomic unit of construction in this context, a block is a grouping of transactions that alter the state of&#xA;the ledger. For example, a &lt;code&gt;coinbase&lt;/code&gt; transaction may be included by a miner to collect a block reward. But in&#xA;order for these to be processed by the network, a miner must provide a proof of work for the serialization of&#xA;the following fields:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Table Driven Tests in Rust</title>
+				<link>https://gregdhill.xyz/posts/rust/table-tests/</link>
+				<pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/rust/table-tests/</guid>
+				<description>&lt;p&gt;One of my favorite ways to write tests in Go is with a table driven test. If you are unfamiliar&#xA;with the concept check out the &lt;a href=&#34;https://dave.cheney.net/2013/06/09/writing-table-driven-tests-in-go&#34;&gt;excellent post by Dave Cheney&lt;/a&gt;.&#xA;If you need to unit test a component under a multitude of edge cases, then this is good technique to adopt.&#xA;Anyway, I&amp;rsquo;m learning Rust in my spare time so I thought I&amp;rsquo;d best give it a go. Hopefully this will suffice, but if you&#xA;think it could be improved please hit me up on &lt;a href=&#34;https://twitter.com/gregorydhill&#34;&gt;twitter&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ERC Token Standards</title>
+				<link>https://gregdhill.xyz/posts/ethereum/erc-tokens/</link>
+				<pubDate>Sat, 05 Oct 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/ethereum/erc-tokens/</guid>
+				<description>&lt;p&gt;You may be familiar with the concept of a Request for Comments (RFC) from a body such as the Internet Engineering&#xA;Task Force (IETF). They are just technical documents that describe the specifications for a particular technology -&#xA;&lt;code&gt;HTTP/1.1&lt;/code&gt; is described by &lt;a href=&#34;https://www.ietf.org/rfc/rfc2616.txt&#34;&gt;RFC-2616&lt;/a&gt; for instance. Application level standards&#xA;in the Ethereum ecosystem are thus named accordingly, forming one possible part of an Ethereum Improvement Proposal (EIP).&#xA;For more details on this, check out &lt;a href=&#34;https://github.com/ethereum/EIPs/blob/master/EIPS/eip-1.md&#34;&gt;EIP-1&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Decentralized Autonomous Organizations (DAO)</title>
+				<link>https://gregdhill.xyz/posts/ethereum/dao/</link>
+				<pubDate>Sat, 28 Sep 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/ethereum/dao/</guid>
+				<description>&lt;p&gt;In traditional governance systems, we rely upon human entities to enact policies on&#xA;behalf of constituents. This may viewed as in contemporary politics or in the hierarchical&#xA;structure of an enterprise. An historical issue however, is that it is not always possible&#xA;to trust the judgement of those in charge. In economics, this is known as the&#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem&#34;&gt;principle-agent problem&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;A DAO is a form of self-enforcing protocol, typically modelled as a smart contract. Each&#xA;decision is recorded on a public ledger which ensures transparency. It allows participants&#xA;to propose, vote on and enact policies, guided by a strict set of rules.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Recursive Linear Prefix (RLP) Encoding</title>
+				<link>https://gregdhill.xyz/posts/ethereum/rlp-encoding/</link>
+				<pubDate>Sun, 15 Sep 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/ethereum/rlp-encoding/</guid>
+				<description>&lt;p&gt;I was recently tasked with developing a new encoding library for &lt;a href=&#34;https://github.com/hyperledger/burrow&#34;&gt;Hyperledger Burrow&lt;/a&gt;&#xA;to further interoperability with the broader Ethereum ecosystem. Recursive Linear Prefix (RLP) is a data format used to store&#xA;state in Ethereum, more precisely it is an algorithm for representing arbitrary data structures in binary form.&#xA;Unlike other serialization techniques however, the output is position dependant in that recovering the original object&#xA;requires knowledge of the input structure.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IPFS Camp 2019 (June 27-30)</title>
+				<link>https://gregdhill.xyz/posts/travel/ipfs_camp_2019/</link>
+				<pubDate>Sat, 06 Jul 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/travel/ipfs_camp_2019/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;../img/ipfs_camp_logo.png&#34; alt=&#34;IPFS Camp&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;I was extremely humbled to attend the first ever Interplanetary File System (IPFS) camp last week.&#xA;It comprised approximately three days of tutorials, lectures and problem solving in the idyllic Campus La Mola, a short distance from Barcelona, Spain. There were roughly 150 attendees from around the globe who came together to discuss ideas for&#xA;the distributed web, focusing on content addressable methods of data dissemination and persistence&#xA;but expanding on higher level technologies which build upon these ideas. For instance, the first day started with some core&#xA;modules which explored concepts such as data processing and retrieval, but later led onto some lightning talks from developers&#xA;whom had incorporated IPFS into their stack. A good example of this was &lt;a href=&#34;https://qri.io/&#34;&gt;qri.io&lt;/a&gt; who summarized problems&#xA;of traditional data management in normal analysis workflows, notably audibility, and defined a method for describing mutability&#xA;by bundling verifiable datasets with runtimes and configurations in a similar manner to git. Another talk which hit close to&#xA;home was presented by an employee of Netflix who was experimenting with &lt;a href=&#34;https://containerd.io/&#34;&gt;containerd&lt;/a&gt; over IPFS for improving download speeds at scale&#xA;compared to that of centralized registries. I recently started a project called &lt;a href=&#34;https://github.com/gregdhill/gantry&#34;&gt;gantry&lt;/a&gt; which attempts a similar feat but&#xA;with any OCI compliant specification, so this talk gave me some great ideas for how I may benchmark my framework. I was also particularly surprised and excited to&#xA;see &lt;a href=&#34;https://en.wikipedia.org/wiki/Juan_Benet_%28computer_scientist%29&#34;&gt;Juan Benet&lt;/a&gt; give an opening keynote on the first day of camp to welcome attendees and emphasize&#xA;the importance of the work we do. In true interplanetary style this all took place in a hall filled with planets hanging from the ceiling and an entrance corridor&#xA;decorated as a space ship with complementary smoke effects!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Let&#39;s Go Kubernetes</title>
+				<link>https://gregdhill.xyz/posts/go/kubernetes/</link>
+				<pubDate>Sat, 27 Apr 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/go/kubernetes/</guid>
+				<description>&lt;p&gt;Welcome to the first post from what will hopefully become a series on my adventures with Go! I&amp;rsquo;m really lucky to be able to experiment with some super awesome&#xA;technologies which I will endeavour to write about more, so if you find this post helpful please let me know on &lt;a href=&#34;https://twitter.com/gregorydhill&#34;&gt;twitter&lt;/a&gt;!&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;../img/kubernetes.png&#34; alt=&#34;Kubernetes Logo&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;If you&amp;rsquo;re new to Go, follow the &lt;a href=&#34;https://golang.org/doc/install&#34;&gt;getting started docs&lt;/a&gt;. You&amp;rsquo;ll also need to configure access to a Kubernetes cluster,&#xA;or install &lt;a href=&#34;https://kubernetes.io/docs/setup/minikube/&#34;&gt;Minikube&lt;/a&gt; - a single local node. In the process of setting this up you will likely install&#xA;&lt;code&gt;kubectl&lt;/code&gt;, though not strictly necessary for this introduction, I would first recommend you explore what it can do. Well known developer, Kelsey Hightower -&#xA;co-author of &amp;ldquo;&lt;a href=&#34;http://shop.oreilly.com/product/0636920043874.do&#34;&gt;Kubernetes: Up and Running&lt;/a&gt;&amp;rdquo; - famously coined this particular tool as the &lt;a href=&#34;https://twitter.com/kelseyhightower/status/1070413458045202433&#34;&gt;new SSH&lt;/a&gt;.&#xA;It is the main gateway into the world of container orchestration, and before continuing with this post I highly recommend exploring what it can do as it&#xA;underpins a lot of what we are going to talk about. I also encourage you to learn the distinctions between common Kubernetes object types, as some of the&#xA;terminology that follows may prove unfamiliar.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Generating &amp; Modelling Cryptography</title>
+				<link>https://gregdhill.xyz/posts/cryptoknight/</link>
+				<pubDate>Mon, 08 Oct 2018 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/cryptoknight/</guid>
+				<description>&lt;p&gt;CryptoKnight is a framework I recently released which follows the methodology described in my publication for synthesizing a scalable dataset of cryptographic primitives to feed a unique Convolutional Neural Network. In effect, this allows us to generate and model a substantial amount of data to quickly identify cryptographic algorithms (such as AES, RSA, RC4, or MD5) in reference binary executables. By safely learning this statistical representation, malware analysts can efficiently compare it against crypto-ransomware samples in a controlled environment.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

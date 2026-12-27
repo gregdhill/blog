@@ -1,40 +1,42 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-	<meta charset="UTF-8">
-	<meta name="description" content="Interested in Blockchains, Cryptography and Distributed Systems.">
-	<meta name="keywords" content="computer, security, ethical hacker, researcher, inventor, abertay, dundee, edinburgh, machine learning, mathematics, cryptography, blockchains, reverse engineering, linux, programming, scotland, greg hill">
-	<meta name="author" content="Gregory Hill">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Gregory Hill | Online Key Management</title>
-	<link href="../../css/style.css" rel="stylesheet">
-	<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
-	<link rel="apple-touch-icon" sizes="180x180" href="../../img/apple-touch-icon.png">
-	<link rel="icon" type="image/png" href="../../img/favicon-32x32.png" sizes="32x32">
-	<link rel="icon" type="image/png" href="../../img/favicon-16x16.png" sizes="16x16">
-	<link rel="manifest" href="../../img/manifest.json">
-	<link rel="mask-icon" href="../../img/safari-pinned-tab.svg" color="#5bbad5">
-	<link rel="shortcut icon" href="../../img/favicon.ico">
-	<meta name="msapplication-config" content="/img/browserconfig.xml">
-	<meta name="theme-color" content="#ffffff">
-	
-</head><body>
-    <main><div class="post">
-    <div class="post-info">
-        
-        Dec 31, 2020
-        · 1115 words
-        · 6 minute read
-        
-    </div>
-
-    <h1 class="post-title">
-        Online Key Management
-    </h1>
-
-    <div class="post-tags"></div>
-
-    <div class="post-body">
-        <p>I was recently looking into key management for the <a href="https://gitlab.com/interlay/btc-parachain">BTC-Parachain</a> and associated client software. Like similar software - namely Proof-of-Stake (PoS) validators or arbitrage keepers - they are designed to run autonomously 24/7 with unrestricted access to private keys for signing. In my effort to understand best-practices I decided to compare approaches across the industry.</p>
+<html lang="en-gb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Key Management | Gregory Hill</title>
+  <meta name="description" content="I was recently looking into key management for the BTC-Parachain and associated client software. Like similar software - namely Proof-of-Stake (PoS) validators or arbitrage keepers - they are designed …">
+  <meta name="author" content="Gregory Hill">
+  <meta property="og:title" content="Online Key Management">
+  <meta property="og:description" content="I was recently looking into key management for the BTC-Parachain and associated client software. Like similar software - namely Proof-of-Stake (PoS) validators or arbitrage keepers - they are designed …">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gregdhill.xyz/posts/key-management/">
+  <meta property="og:image" content="https://gregdhill.xyz/profile.jpg">
+  <link rel="canonical" href="https://gregdhill.xyz/posts/key-management/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Gregory Hill" href="../../posts/index.xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../fonts/host-grotesk-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/site.min.0a4dc70190e38da55d8d476874115073ffec27c274e50a035152d7d705aeaab4.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="mark" href="../../">Gregory Hill</a>
+    <nav aria-label="Main">
+      <a href="../../ai/">AI</a>
+      <a href="../../posts/" aria-current="true">Writing</a>
+      <a href="../../projects/">Projects</a>
+    </nav>
+  </header>
+  <main id="main">
+<article>
+  <header class="title">
+    <h1 style="view-transition-name:p8997b469e992e91ed7394b4af351ae73">Online Key Management</h1>
+    <p>
+      <span><time datetime="2020-12-31">31 December 2020</time>, 6 minute read</span>
+    </p>
+  </header>
+  <div class="band read">
+    <div class="prose"><p>I was recently looking into key management for the <a href="https://gitlab.com/interlay/btc-parachain">BTC-Parachain</a> and associated client software. Like similar software - namely Proof-of-Stake (PoS) validators or arbitrage keepers - they are designed to run autonomously 24/7 with unrestricted access to private keys for signing. In my effort to understand best-practices I decided to compare approaches across the industry.</p>
 <h3 id="bitcoin">Bitcoin</h3>
 <p>There are a number of standards that contribute to secure key management in Bitcoin and related technologies such as Ethereum. The first, known as <a href="https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki">BIP32</a>, formalizes Hierarchical Deterministic Wallets; derivation of a tree of key-pairs from a master seed. Another, <a href="https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki">BIP38</a>, focuses on passphrase protection; both to encrypt pre-existing and generate pre-encrypted keys. Lastly, <a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP39</a>, extends BIP32 with a strategy to generate the master seed from a mnemonic phrase. Multisignatures can also be used to improve security by physically separating the private keys required to spend from a wallet. For example, &ldquo;m-of-n&rdquo; style addresses allow &ldquo;m&rdquo; signatures to unlock a payment designated to &ldquo;n&rdquo; participants.</p>
 <p>Proof-of-Work (PoW) mining software has no need for key management since only an address is needed to generate the special coinbase transaction to mint coins. When using software such as <a href="https://github.com/ckolivas/cgminer">CGMiner</a> or <a href="https://github.com/luke-jr/bfgminer">BFGMiner</a> this is typically a configuration detail - mining pools will likely surface joint payout through registration. <a href="https://bitcoin.org/en/bitcoin-core/">Bitcoin Core</a> itself has an integrated wallet which can be encrypted at rest. Upon starting the software, it may prompt the user for a password which decrypts the master key into memory using AES-256-CBC.</p>
@@ -51,12 +53,12 @@
 <p>Secure key management is difficult to get right and many projects simply defer to the end-user. In an enterprise system there are many additional risk factors which need to be accounted for such as joint access. In such situations it is important to create a policy that identifies recourse should the system be compromised.</p>
 <p><strong>Encryption at rest</strong> is perhaps the most important recommendation to consider when storing keys locally. Without the passphrase, an attacker with physical access to the hard drive should not be able to recover the signing keys. Other important architectural considerations are <strong>key-rotation</strong> to limit the fallout of improper key handling and <strong>multi-party</strong> schemes to limit the exposure of online keys - i.e. using offline keys backed onto external mediums to hold funds and revoke online keys.</p>
 <p>Specialized hardware can be used to generate, sign and manage digital keys. Facilitated access can can limit the exposure of keys and alleviate responsibility. <strong>Hardware Wallets (HW)</strong> derive a master seed for hierarchical key generation based on a mnemonic phase. Further interactions with compatible software are typically guarded by a manual approval process. The threat model here assumes that the software is untrusted. <strong>Hardware Security Modules (HSM)</strong> also allow software to delegate signing operations but are commonly designed with access management in mind.</p>
-<h3 id="ledgerhttpswwwledgercom"><a href="https://www.ledger.com/">Ledger</a></h3>
+<h3 id="ledger"><a href="https://www.ledger.com/">Ledger</a></h3>
 <p>There are a few different models, but each device uses the same Blockchain Open Ledger Operating System (BOLOS) and app development toolkit. The marketplace (<a href="https://www.ledger.com/ledger-live">Ledger Live</a>) hosts many popular applications for various cryptocurrencies - including <a href="https://github.com/LedgerHQ/app-bitcoin">Bitcoin</a> and <a href="https://github.com/LedgerHQ/app-ethereum">Ethereum</a>. As discussed above, Tendermint even has a custom application which supports autonomous signing for PoS validators. Many of the other (user-oriented) applications do not support similar <em>autonomous</em> operations, however it is possible to fork them and load the custom build onto the firmware.</p>
-<h3 id="trezorhttpstrezorio"><a href="https://trezor.io/">Trezor</a></h3>
+<h3 id="trezor"><a href="https://trezor.io/">Trezor</a></h3>
 <p>Designed by <a href="https://satoshilabs.com/">SatoshiLabs</a>, Trezor&rsquo;s application architecture differs from that of its competitor. Recognized coins, tokens and FIDO/U2F apps are described in the <a href="https://github.com/trezor/trezor-firmware">core firmware</a>, limited only by the <a href="https://github.com/trezor/trezor-firmware/tree/master/crypto">cryptographic library</a>. There is no apparent ability to disable tx verification for autonomous signing which may make this device difficult to use for enterprise systems.</p>
 <p>On a related note, a recent innovation based on <a href="https://wiki.trezor.io/Shamir_Backup">Shamir&rsquo;s secrets</a> (<a href="https://github.com/satoshilabs/slips/blob/master/slip-0039.md">SLIP-0039</a>) provides a safe way to split the master seed into multiple shares such that a minimum number of parts can recover the original secret.</p>
-<h3 id="yubihsmhttpswwwyubicocomproductshardware-security-module"><a href="https://www.yubico.com/products/hardware-security-module/">YubiHSM</a></h3>
+<h3 id="yubihsm"><a href="https://www.yubico.com/products/hardware-security-module/">YubiHSM</a></h3>
 <p>The latest version of this tamper resistant device has extensive cryptographic support. Supporting up to sixteen concurrent connections, the device can even be shared by multiple networked servers. The <a href="https://github.com/Yubico/yubihsm-shell">open-source SDK</a> has already been integrated with a number of popular projects such as Cosmos.</p>
 <h3 id="cloud">Cloud</h3>
 <p>Depending on the service provider, it may also be possible to use a hosted key management solution:</p>
@@ -70,23 +72,19 @@
 <blockquote>
 <p>This was also published on <a href="https://gdouglashill.medium.com/online-key-management-919d022c207e">Medium</a>.</p>
 </blockquote>
-
-    </div>
-</div></main>
-</body><footer>
-
-    
-    <a class="footer-social" href="https://github.com/gregdhill">
-        <i class="grow fa fa-github fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://twitter.com/gregorydhill">
-        <i class="grow fa fa-twitter fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en">
-        <i class="grow fa fa-graduation-cap fa-2x" aria-hidden="true"></i>
-    </a>
-    
-
-</footer></html>
+</div>
+  </div>
+</article>
+<nav class="band turn" aria-label="More posts"><a href="../../posts/bitcoin/bip47/"><span>Older</span> BIP47: TL;DR</a><a class="next" href="../../posts/cosmos-sdk-vs-substrate/"><span>Newer</span> Cosmos SDK vs Substrate</a>
+</nav>
+</main>
+  <footer>
+    <nav aria-label="Elsewhere">
+      <a href="https://github.com/gregdhill" rel="me">GitHub</a>
+      <a href="https://twitter.com/gregorydhill" rel="me">Twitter</a>
+      <a href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+      <a href="../../posts/index.xml">RSS</a>
+    </nav>
+  </footer>
+</body>
+</html>

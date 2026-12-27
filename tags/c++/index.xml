@@ -1,20 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>c&#43;&#43; on </title>
-    <link>/tags/c&#43;&#43;/</link>
-    <description>Recent content in c&#43;&#43; on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sun, 22 Dec 2019 00:00:00 +0000</lastBuildDate><atom:link href="/tags/c++/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Proof of Work (Explained)</title>
-      <link>/posts/bitcoin/pow_explained/</link>
-      <pubDate>Sun, 22 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/pow_explained/</guid>
-      <description>So you&amp;rsquo;ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the core codebase written in C++ to understand how one can generate and include a block in the chain. Starting with the atomic unit of construction in this context, a block is a grouping of transactions that alter the state of the ledger. For example, a coinbase transaction may be included by a miner to collect a block reward.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>C&#43;&#43; on Gregory Hill</title>
+		<link>https://gregdhill.xyz/tags/c&#43;&#43;/</link>
+		<description>Recent content in C&#43;&#43; on Gregory Hill</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 22 Dec 2019 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gregdhill.xyz/tags/c++/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Proof of Work (Explained)</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/pow_explained/</link>
+				<pubDate>Sun, 22 Dec 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/pow_explained/</guid>
+				<description>&lt;p&gt;So you&amp;rsquo;ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the&#xA;core codebase written in C++ to understand how one can generate and include a block in the chain. Starting with&#xA;the atomic unit of construction in this context, a block is a grouping of transactions that alter the state of&#xA;the ledger. For example, a &lt;code&gt;coinbase&lt;/code&gt; transaction may be included by a miner to collect a block reward. But in&#xA;order for these to be processed by the network, a miner must provide a proof of work for the serialization of&#xA;the following fields:&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

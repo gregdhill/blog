@@ -1,58 +1,52 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>bitcoin on </title>
-    <link>/tags/bitcoin/</link>
-    <description>Recent content in bitcoin on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2020 00:00:00 +0000</lastBuildDate><atom:link href="/tags/bitcoin/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>BIP47: TL;DR</title>
-      <link>/posts/bitcoin/bip47/</link>
-      <pubDate>Sat, 05 Dec 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/bip47/</guid>
-      <description>Reusable payment codes simplify identity management without loss of privacy.</description>
-    </item>
-    
-    <item>
-      <title>LedgerJS</title>
-      <link>/posts/bitcoin/ledger-js/</link>
-      <pubDate>Sat, 25 Jul 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/ledger-js/</guid>
-      <description>A hardware wallet is a specialized physical device used to store (and derive) your private keys. Some of the most popular products are developed by Ledger and you may be familiar with the Nano series. They support developing custom applications in C (for now, but Rust is coming) and the active library is well stocked, both Bitcoin and Ethereum have dedicated applications. To build on top of these we need to speak through the application protocol data unit (APDU) - for which Bitcoin has a technical specification.</description>
-    </item>
-    
-    <item>
-      <title>ELI5: Bitcoin Difficulty</title>
-      <link>/posts/bitcoin/eli5-difficulty/</link>
-      <pubDate>Mon, 13 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/eli5-difficulty/</guid>
-      <description>In Bitcoin, difficulty is the measure of how hard it is to mine a block. To ensure constant output, this rate is adjusted every 2016 blocks - anticipating block production to take around ten minutes, we can expect recalculation every two weeks. If more blocks are produced than expected then the difficulty is increased, otherwise it is lowered.
-The following formulae can be used to calculate the difficulty rate for any given height - substituting an expected average of 600 seconds (10 minutes) and a base difficulty (introduced at genesis) of 1.</description>
-    </item>
-    
-    <item>
-      <title>Containerizing Bitcoin</title>
-      <link>/posts/bitcoin/docker/</link>
-      <pubDate>Fri, 10 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/docker/</guid>
-      <description>There are over 500,000 lines of code in Bitcoin Core, roughly 70% of which is pure C++. Compile times vary, but if you just want to get a node up and running, docker is the easiest way to go. Here&amp;rsquo;s something I prepared earlier&amp;hellip;
-Courtesy of the official docs, there are only four commands to run which build bitcoind, bitcoin-cli and bitcoin-qt. The dependencies are clearly outlined for different architectures - including OSx, Windows and Unix flavours - but in my Dockerfile I have chosen to extend Ubuntu.</description>
-    </item>
-    
-    <item>
-      <title>Proof of Work (Explained)</title>
-      <link>/posts/bitcoin/pow_explained/</link>
-      <pubDate>Sun, 22 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/pow_explained/</guid>
-      <description>So you&amp;rsquo;ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the core codebase written in C++ to understand how one can generate and include a block in the chain. Starting with the atomic unit of construction in this context, a block is a grouping of transactions that alter the state of the ledger. For example, a coinbase transaction may be included by a miner to collect a block reward.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Bitcoin on Gregory Hill</title>
+		<link>https://gregdhill.xyz/tags/bitcoin/</link>
+		<description>Recent content in Bitcoin on Gregory Hill</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Dec 2020 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gregdhill.xyz/tags/bitcoin/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>BIP47: TL;DR</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/bip47/</link>
+				<pubDate>Sat, 05 Dec 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/bip47/</guid>
+				<description>Reusable payment codes simplify identity management without loss of privacy.</description>
+			</item>
+			<item>
+				<title>LedgerJS</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/ledger-js/</link>
+				<pubDate>Sat, 25 Jul 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/ledger-js/</guid>
+				<description>&lt;p&gt;A hardware wallet is a specialized physical device used to store (and &lt;a href=&#34;https://en.bitcoin.it/wiki/Deterministic_wallet&#34;&gt;derive&lt;/a&gt;) your private keys.&#xA;Some of the most popular products are developed by &lt;a href=&#34;https://www.ledger.com/&#34;&gt;Ledger&lt;/a&gt; and you may be familiar with the Nano series. They support developing&#xA;custom applications in C (for now, but Rust &lt;a href=&#34;https://github.com/LedgerHQ/rust-app-demo&#34;&gt;is coming&lt;/a&gt;) and the active library is well stocked, both&#xA;&lt;a href=&#34;https://github.com/LedgerHQ/app-bitcoin&#34;&gt;Bitcoin&lt;/a&gt; and &lt;a href=&#34;https://github.com/LedgerHQ/app-ethereum&#34;&gt;Ethereum&lt;/a&gt; have dedicated applications. To build on top of&#xA;these we need to speak through the application protocol data unit (APDU) - for which Bitcoin has a &lt;a href=&#34;https://blog.ledger.com/btchip-doc/bitcoin-technical-beta.html&#34;&gt;technical specification&lt;/a&gt;.&#xA;There are also some high-level libraries that simplify this task and in this post I will give an example of how we can use the JS/TS API to read your public keys&#xA;and sign a Bitcoin transaction.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ELI5: Bitcoin Difficulty</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/eli5-difficulty/</link>
+				<pubDate>Mon, 13 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/eli5-difficulty/</guid>
+				<description>&lt;p&gt;In Bitcoin, difficulty is the measure of how hard it is to mine a block. To ensure constant output, this rate is adjusted every 2016 blocks - anticipating block production to take around ten minutes, we can expect recalculation every two weeks. If more blocks are produced than expected then the difficulty is increased, otherwise it is lowered.&lt;/p&gt;&#xA;&lt;p&gt;The following formulae can be used to calculate the difficulty rate for any given height - substituting an expected average of 600 seconds (10 minutes) and a base difficulty (introduced at genesis) of &lt;code&gt;1.0&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Containerizing Bitcoin</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/docker/</link>
+				<pubDate>Fri, 10 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/docker/</guid>
+				<description>&lt;p&gt;There are over 500,000 lines of code in Bitcoin Core, roughly 70% of which is pure C++. Compile times vary, but if you just want to get a node up and running, docker is the easiest way to go. Here&amp;rsquo;s something I prepared &lt;a href=&#34;https://github.com/gregdhill/bitcoin-docker&#34;&gt;earlier&lt;/a&gt;&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;Courtesy of the &lt;a href=&#34;https://github.com/bitcoin/bitcoin/blob/master/doc/build-unix.md#to-build&#34;&gt;official docs&lt;/a&gt;, there are only four commands to run which build &lt;code&gt;bitcoind&lt;/code&gt;, &lt;code&gt;bitcoin-cli&lt;/code&gt; and &lt;code&gt;bitcoin-qt&lt;/code&gt;. The dependencies are clearly outlined for different architectures - including OSx, Windows and Unix flavours - but in my Dockerfile I have chosen to extend Ubuntu. Checkout the repository linked above to build the image yourself or use &lt;code&gt;gregdhill/bitcoin:latest&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Proof of Work (Explained)</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/pow_explained/</link>
+				<pubDate>Sun, 22 Dec 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/pow_explained/</guid>
+				<description>&lt;p&gt;So you&amp;rsquo;ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the&#xA;core codebase written in C++ to understand how one can generate and include a block in the chain. Starting with&#xA;the atomic unit of construction in this context, a block is a grouping of transactions that alter the state of&#xA;the ledger. For example, a &lt;code&gt;coinbase&lt;/code&gt; transaction may be included by a miner to collect a block reward. But in&#xA;order for these to be processed by the network, a miner must provide a proof of work for the serialization of&#xA;the following fields:&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

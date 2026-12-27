@@ -1,40 +1,42 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-	<meta charset="UTF-8">
-	<meta name="description" content="Interested in Blockchains, Cryptography and Distributed Systems.">
-	<meta name="keywords" content="computer, security, ethical hacker, researcher, inventor, abertay, dundee, edinburgh, machine learning, mathematics, cryptography, blockchains, reverse engineering, linux, programming, scotland, greg hill">
-	<meta name="author" content="Gregory Hill">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Gregory Hill | Proof of Work (Explained)</title>
-	<link href="../../../css/style.css" rel="stylesheet">
-	<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
-	<link rel="apple-touch-icon" sizes="180x180" href="../../../img/apple-touch-icon.png">
-	<link rel="icon" type="image/png" href="../../../img/favicon-32x32.png" sizes="32x32">
-	<link rel="icon" type="image/png" href="../../../img/favicon-16x16.png" sizes="16x16">
-	<link rel="manifest" href="../../../img/manifest.json">
-	<link rel="mask-icon" href="../../../img/safari-pinned-tab.svg" color="#5bbad5">
-	<link rel="shortcut icon" href="../../../img/favicon.ico">
-	<meta name="msapplication-config" content="/img/browserconfig.xml">
-	<meta name="theme-color" content="#ffffff">
-	
-</head><body>
-    <main><div class="post">
-    <div class="post-info">
-        
-        Dec 22, 2019
-        · 366 words
-        · 2 minute read
-        
-    </div>
-
-    <h1 class="post-title">
-        Proof of Work (Explained)
-    </h1>
-
-    <div class="post-tags"><a class="tag" href=../../../tags/bitcoin/>#bitcoin</a><a class="tag" href=../../../tags/c&#43;&#43;/>#c&#43;&#43;</a></div>
-
-    <div class="post-body">
-        <p>So you&rsquo;ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the
+<html lang="en-gb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proof of Work (Explained) | Gregory Hill</title>
+  <meta name="description" content="So you’ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the core codebase written in C&#43;&#43; to understand how one can generate and include a block in the …">
+  <meta name="author" content="Gregory Hill">
+  <meta property="og:title" content="Proof of Work (Explained)">
+  <meta property="og:description" content="So you’ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the core codebase written in C&#43;&#43; to understand how one can generate and include a block in the …">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gregdhill.xyz/posts/bitcoin/pow_explained/">
+  <meta property="og:image" content="https://gregdhill.xyz/profile.jpg">
+  <link rel="canonical" href="https://gregdhill.xyz/posts/bitcoin/pow_explained/">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Gregory Hill" href="../../../posts/index.xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../../fonts/host-grotesk-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../../../css/site.min.0a4dc70190e38da55d8d476874115073ffec27c274e50a035152d7d705aeaab4.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="mark" href="../../../">Gregory Hill</a>
+    <nav aria-label="Main">
+      <a href="../../../ai/">AI</a>
+      <a href="../../../posts/" aria-current="true">Writing</a>
+      <a href="../../../projects/">Projects</a>
+    </nav>
+  </header>
+  <main id="main">
+<article>
+  <header class="title">
+    <h1 style="view-transition-name:pce3402b6a41e945605bd5d551ab56841">Proof of Work (Explained)</h1>
+    <p>
+      <span><time datetime="2019-12-22">22 December 2019</time>, 2 minute read</span> <a href="../../../tags/bitcoin/">bitcoin</a> <a href="../../../tags/c&#43;&#43;/">c&#43;&#43;</a>
+    </p>
+  </header>
+  <div class="band read">
+    <div class="prose"><p>So you&rsquo;ve read the theory, but want to understand Bitcoin programmatically. In this post we will analyse the
 core codebase written in C++ to understand how one can generate and include a block in the chain. Starting with
 the atomic unit of construction in this context, a block is a grouping of transactions that alter the state of
 the ledger. For example, a <code>coinbase</code> transaction may be included by a miner to collect a block reward. But in
@@ -73,23 +75,19 @@ a desired hash, all we can do is increment it. There&rsquo;s a useful example of
 <script charset="UTF-8" src="https://gist-it.appspot.com/github.com/bitcoin/bitcoin/blob/5622d8f3156a293e61d0964c33d4b21d8c9fd5e0/src/test/util.cpp?slice=60:64&footer=minimal"></script>
 <p>Providing the final hash meets the criteria and enough nodes know about it, subsequent miners will include it as
 <code>hashPrevBlock</code> in their constructions.</p>
-
-    </div>
-</div></main>
-</body><footer>
-
-    
-    <a class="footer-social" href="https://github.com/gregdhill">
-        <i class="grow fa fa-github fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://twitter.com/gregorydhill">
-        <i class="grow fa fa-twitter fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en">
-        <i class="grow fa fa-graduation-cap fa-2x" aria-hidden="true"></i>
-    </a>
-    
-
-</footer></html>
+</div>
+  </div>
+</article>
+<nav class="band turn" aria-label="More posts"><a href="../../../posts/rust/table-tests/"><span>Older</span> Table Driven Tests in Rust</a><a class="next" href="../../../posts/travel/hyperledger_gf_2020/"><span>Newer</span> Hyperledger Global Forum (2020)</a>
+</nav>
+</main>
+  <footer>
+    <nav aria-label="Elsewhere">
+      <a href="https://github.com/gregdhill" rel="me">GitHub</a>
+      <a href="https://twitter.com/gregorydhill" rel="me">Twitter</a>
+      <a href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+      <a href="../../../posts/index.xml">RSS</a>
+    </nav>
+  </footer>
+</body>
+</html>

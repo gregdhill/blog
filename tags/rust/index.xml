@@ -1,29 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>rust on </title>
-    <link>/tags/rust/</link>
-    <description>Recent content in rust on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Wed, 08 Apr 2020 00:00:00 +0000</lastBuildDate><atom:link href="/tags/rust/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Substrate &amp; Ink</title>
-      <link>/posts/substrate/introduction/</link>
-      <pubDate>Wed, 08 Apr 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/substrate/introduction/</guid>
-      <description>To interact with Polkadot, there are three envisioned development trajectories; a parachain implements it&amp;rsquo;s own runtime logic (think custom sidechain), a parathread is similar but only produces a block when absolutely necessary to update the relay chain, and a smart contract can run atop any chain with the correct execution environment. Substrate enables the former methodology based on a modular architecture with pluggable consensus and Parity maintain an embedded Domain Specific Language (eDSL) atop Substrate for WASM smart contracts.</description>
-    </item>
-    
-    <item>
-      <title>Table Driven Tests in Rust</title>
-      <link>/posts/rust/table-tests/</link>
-      <pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/rust/table-tests/</guid>
-      <description>One of my favorite ways to write tests in Go is with a table driven test. If you are unfamiliar with the concept check out the excellent post by Dave Cheney. If you need to unit test a component under a multitude of edge cases, then this is good technique to adopt. Anyway, I&amp;rsquo;m learning Rust in my spare time so I thought I&amp;rsquo;d best give it a go. Hopefully this will suffice, but if you think it could be improved please hit me up on twitter.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Rust on Gregory Hill</title>
+		<link>https://gregdhill.xyz/tags/rust/</link>
+		<description>Recent content in Rust on Gregory Hill</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 08 Apr 2020 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gregdhill.xyz/tags/rust/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Substrate &amp; Ink</title>
+				<link>https://gregdhill.xyz/posts/substrate/introduction/</link>
+				<pubDate>Wed, 08 Apr 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/substrate/introduction/</guid>
+				<description>&lt;p&gt;To interact with Polkadot, there are three envisioned development trajectories; a parachain implements it&amp;rsquo;s own runtime logic (think custom sidechain), a parathread is similar but only produces a block when absolutely necessary to update the relay chain, and a smart contract can run atop any chain with the correct execution environment. Substrate enables the former methodology based on a modular architecture with pluggable consensus and Parity maintain an embedded Domain Specific Language (eDSL) atop Substrate for WASM smart contracts.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Table Driven Tests in Rust</title>
+				<link>https://gregdhill.xyz/posts/rust/table-tests/</link>
+				<pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/rust/table-tests/</guid>
+				<description>&lt;p&gt;One of my favorite ways to write tests in Go is with a table driven test. If you are unfamiliar&#xA;with the concept check out the &lt;a href=&#34;https://dave.cheney.net/2013/06/09/writing-table-driven-tests-in-go&#34;&gt;excellent post by Dave Cheney&lt;/a&gt;.&#xA;If you need to unit test a component under a multitude of edge cases, then this is good technique to adopt.&#xA;Anyway, I&amp;rsquo;m learning Rust in my spare time so I thought I&amp;rsquo;d best give it a go. Hopefully this will suffice, but if you&#xA;think it could be improved please hit me up on &lt;a href=&#34;https://twitter.com/gregorydhill&#34;&gt;twitter&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

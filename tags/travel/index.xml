@@ -1,29 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>travel on </title>
-    <link>/tags/travel/</link>
-    <description>Recent content in travel on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Wed, 25 Mar 2020 00:00:00 +0000</lastBuildDate><atom:link href="/tags/travel/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Hyperledger Global Forum (2020)</title>
-      <link>/posts/travel/hyperledger_gf_2020/</link>
-      <pubDate>Wed, 25 Mar 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/travel/hyperledger_gf_2020/</guid>
-      <description>Since I am on lock-down due to the ongoing coronavirus pandemic I decided this would be a good time to write up some notes from my recent visit to Phoenix, Arizona. The conference lasted around four days, though I had some buffer around this for travel - with time to visit the local desert botanical gardens! Fortunately, it was still well attended despite the obvious health concerns but the Linux Foundation made every effort to accommodate guests.</description>
-    </item>
-    
-    <item>
-      <title>IPFS Camp 2019 (June 27-30)</title>
-      <link>/posts/travel/ipfs_camp_2019/</link>
-      <pubDate>Sat, 06 Jul 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/travel/ipfs_camp_2019/</guid>
-      <description>I was extremely humbled to attend the first ever Interplanetary File System (IPFS) camp last week. It comprised approximately three days of tutorials, lectures and problem solving in the idyllic Campus La Mola, a short distance from Barcelona, Spain. There were roughly 150 attendees from around the globe who came together to discuss ideas for the distributed web, focusing on content addressable methods of data dissemination and persistence but expanding on higher level technologies which build upon these ideas.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Travel on Gregory Hill</title>
+		<link>https://gregdhill.xyz/tags/travel/</link>
+		<description>Recent content in Travel on Gregory Hill</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 25 Mar 2020 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gregdhill.xyz/tags/travel/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hyperledger Global Forum (2020)</title>
+				<link>https://gregdhill.xyz/posts/travel/hyperledger_gf_2020/</link>
+				<pubDate>Wed, 25 Mar 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/travel/hyperledger_gf_2020/</guid>
+				<description>&lt;p&gt;Since I am on lock-down due to the ongoing coronavirus pandemic I decided this would be a good time to write up some notes from my recent visit to Phoenix, Arizona. The conference lasted around four days, though I had some buffer around this for travel - with time to visit the local desert botanical gardens! Fortunately, it was still well attended despite the obvious health concerns but the Linux Foundation made every effort to accommodate guests. The first two days were designated for talks and demonstrations, &amp;rsquo;ending&amp;rsquo; with a visit to the ironically named Corona ranch for dinner and drinks. The last two days were exclusively for technical workshops, with representation from most projects in the greenhouse.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IPFS Camp 2019 (June 27-30)</title>
+				<link>https://gregdhill.xyz/posts/travel/ipfs_camp_2019/</link>
+				<pubDate>Sat, 06 Jul 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/travel/ipfs_camp_2019/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;../../img/ipfs_camp_logo.png&#34; alt=&#34;IPFS Camp&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;I was extremely humbled to attend the first ever Interplanetary File System (IPFS) camp last week.&#xA;It comprised approximately three days of tutorials, lectures and problem solving in the idyllic Campus La Mola, a short distance from Barcelona, Spain. There were roughly 150 attendees from around the globe who came together to discuss ideas for&#xA;the distributed web, focusing on content addressable methods of data dissemination and persistence&#xA;but expanding on higher level technologies which build upon these ideas. For instance, the first day started with some core&#xA;modules which explored concepts such as data processing and retrieval, but later led onto some lightning talks from developers&#xA;whom had incorporated IPFS into their stack. A good example of this was &lt;a href=&#34;https://qri.io/&#34;&gt;qri.io&lt;/a&gt; who summarized problems&#xA;of traditional data management in normal analysis workflows, notably audibility, and defined a method for describing mutability&#xA;by bundling verifiable datasets with runtimes and configurations in a similar manner to git. Another talk which hit close to&#xA;home was presented by an employee of Netflix who was experimenting with &lt;a href=&#34;https://containerd.io/&#34;&gt;containerd&lt;/a&gt; over IPFS for improving download speeds at scale&#xA;compared to that of centralized registries. I recently started a project called &lt;a href=&#34;https://github.com/gregdhill/gantry&#34;&gt;gantry&lt;/a&gt; which attempts a similar feat but&#xA;with any OCI compliant specification, so this talk gave me some great ideas for how I may benchmark my framework. I was also particularly surprised and excited to&#xA;see &lt;a href=&#34;https://en.wikipedia.org/wiki/Juan_Benet_%28computer_scientist%29&#34;&gt;Juan Benet&lt;/a&gt; give an opening keynote on the first day of camp to welcome attendees and emphasize&#xA;the importance of the work we do. In true interplanetary style this all took place in a hall filled with planets hanging from the ceiling and an entrance corridor&#xA;decorated as a space ship with complementary smoke effects!&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

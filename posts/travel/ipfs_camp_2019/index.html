@@ -1,40 +1,43 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-	<meta charset="UTF-8">
-	<meta name="description" content="Interested in Blockchains, Cryptography and Distributed Systems.">
-	<meta name="keywords" content="computer, security, ethical hacker, researcher, inventor, abertay, dundee, edinburgh, machine learning, mathematics, cryptography, blockchains, reverse engineering, linux, programming, scotland, greg hill">
-	<meta name="author" content="Gregory Hill">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Gregory Hill | IPFS Camp 2019 (June 27-30)</title>
-	<link href="../../../css/style.css" rel="stylesheet">
-	<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
-	<link rel="apple-touch-icon" sizes="180x180" href="../../../img/apple-touch-icon.png">
-	<link rel="icon" type="image/png" href="../../../img/favicon-32x32.png" sizes="32x32">
-	<link rel="icon" type="image/png" href="../../../img/favicon-16x16.png" sizes="16x16">
-	<link rel="manifest" href="../../../img/manifest.json">
-	<link rel="mask-icon" href="../../../img/safari-pinned-tab.svg" color="#5bbad5">
-	<link rel="shortcut icon" href="../../../img/favicon.ico">
-	<meta name="msapplication-config" content="/img/browserconfig.xml">
-	<meta name="theme-color" content="#ffffff">
-	
-</head><body>
-    <main><div class="post">
-    <div class="post-info">
-        
-        Jul 6, 2019
-        · 764 words
-        · 4 minute read
-        
-    </div>
-
-    <h1 class="post-title">
-        IPFS Camp 2019 (June 27-30)
-    </h1>
-
-    <div class="post-tags"><a class="tag" href=../../../tags/travel/>#travel</a><a class="tag" href=../../../tags/conferences/>#conferences</a></div>
-
-    <div class="post-body">
-        <p><img src="../../../img/ipfs_camp_logo.png" alt="IPFS Camp"></p>
+<html lang="en-gb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPFS Camp 2019 (June 27-30) | Gregory Hill</title>
+  <meta name="description" content="I was extremely humbled to attend the first ever Interplanetary File System (IPFS) camp last week. It comprised approximately three days of tutorials, lectures and problem solving in the idyllic …">
+  <meta name="author" content="Gregory Hill">
+  <meta property="og:title" content="IPFS Camp 2019 (June 27-30)">
+  <meta property="og:description" content="I was extremely humbled to attend the first ever Interplanetary File System (IPFS) camp last week. It comprised approximately three days of tutorials, lectures and problem solving in the idyllic …">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gregdhill.xyz/posts/travel/ipfs_camp_2019/">
+  <meta property="og:image" content="https://gregdhill.xyz/profile.jpg">
+  <link rel="canonical" href="https://gregdhill.xyz/posts/travel/ipfs_camp_2019/">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Gregory Hill" href="../../../posts/index.xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../../fonts/host-grotesk-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../../../css/site.min.0a4dc70190e38da55d8d476874115073ffec27c274e50a035152d7d705aeaab4.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="mark" href="../../../">Gregory Hill</a>
+    <nav aria-label="Main">
+      <a href="../../../ai/">AI</a>
+      <a href="../../../posts/" aria-current="true">Writing</a>
+      <a href="../../../projects/">Projects</a>
+    </nav>
+  </header>
+  <main id="main">
+<article>
+  <header class="title">
+    <h1 style="view-transition-name:pf40870160ce83c9d9380a2bbe41ef3bf">IPFS Camp 2019 (June 27-30)</h1>
+    <p>
+      <span><time datetime="2019-07-06">6 July 2019</time>, 4 minute read</span> <a href="../../../tags/travel/">travel</a> <a href="../../../tags/conferences/">conferences</a>
+    </p>
+  </header>
+  <div class="band read">
+    <div class="prose"><p><img src="../../../img/ipfs_camp_logo.png" alt="IPFS Camp" loading="lazy">
+</p>
 <p>I was extremely humbled to attend the first ever Interplanetary File System (IPFS) camp last week.
 It comprised approximately three days of tutorials, lectures and problem solving in the idyllic Campus La Mola, a short distance from Barcelona, Spain. There were roughly 150 attendees from around the globe who came together to discuss ideas for
 the distributed web, focusing on content addressable methods of data dissemination and persistence
@@ -46,7 +49,7 @@ by bundling verifiable datasets with runtimes and configurations in a similar ma
 home was presented by an employee of Netflix who was experimenting with <a href="https://containerd.io/">containerd</a> over IPFS for improving download speeds at scale
 compared to that of centralized registries. I recently started a project called <a href="https://github.com/gregdhill/gantry">gantry</a> which attempts a similar feat but
 with any OCI compliant specification, so this talk gave me some great ideas for how I may benchmark my framework. I was also particularly surprised and excited to
-see <a href="https://en.wikipedia.org/wiki/Juan_Benet_(computer_scientist)">Juan Benet</a> give an opening keynote on the first day of camp to welcome attendees and emphasize
+see <a href="https://en.wikipedia.org/wiki/Juan_Benet_%28computer_scientist%29">Juan Benet</a> give an opening keynote on the first day of camp to welcome attendees and emphasize
 the importance of the work we do. In true interplanetary style this all took place in a hall filled with planets hanging from the ceiling and an entrance corridor
 decorated as a space ship with complementary smoke effects!</p>
 <h2 id="reconnaissance">Reconnaissance</h2>
@@ -57,7 +60,8 @@ For the poster project we attempted to present how a content identifier (CID) is
 that reference. We did this by likening the each step to a salmon swimming upstream with its peers until we determine the right path. The next day I then participated in a
 more intrinsic debate on scalability problems, analyzing possible routing problems and how they may be addressed, of which the biggest concern was determined to be unreliable
 nodes - commonly hidden behind a Network Address Translation (NAT) device which obscures explicit connections. Our primary solution was to adopt some form of trust system, whereby nodes would be ranked by the number of successful connection attempts or forwards and punished by misinformation.</p>
-<p><img src="../../../img/deep_dive.png" alt="Deep Dive - Scaling the DHT"></p>
+<p><img src="../../../img/deep_dive.png" alt="Deep Dive - Scaling the DHT" loading="lazy">
+</p>
 <p>As the camp was winding down, we got the chance to participate in some &lsquo;unconfs&rsquo; - informal discussions of prior and future endeavors. I particularly enjoyed connecting
 with a developer from <a href="https://github.com/paritytech/">Parity</a> to discuss how we may leverage IPFS more natively in some of our blockchain frameworks, for which there is no
 firm answer. One other developer mentioned the problem with encryption on IPFS as we no longer get the benefits of de-duplication since this content is designed to be
@@ -65,25 +69,21 @@ probabilistically unique under the security of the given function and key. In re
 discussion on zero-knowledge proofs which led to some discussion about <a href="https://z.cash/">Zcash</a> and how proving keys are mined at genesis.</p>
 <h2 id="landing">Landing</h2>
 <p>After many wonderful discussions and a lot of delicious food the camp ended on Sunday with yet another talk from Juan Benet on how to stay involved with IPFS. This was
-followed by a small graduation ceremony in which my deep dive team were even fortunate enough to win a small prize for attempting to &lsquo;tame the beast&rsquo;! Looking back on
+followed by a small graduation ceremony in which my deep dive team were even fortunate enough to win a small prize for attempting to &rsquo;tame the beast&rsquo;! Looking back on
 my time, I was really lucky to be able to meet so many keen advocates of both open source and decentralization and I hope to meet my fellow cadets again.</p>
-
-    </div>
-</div></main>
-</body><footer>
-
-    
-    <a class="footer-social" href="https://github.com/gregdhill">
-        <i class="grow fa fa-github fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://twitter.com/gregorydhill">
-        <i class="grow fa fa-twitter fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en">
-        <i class="grow fa fa-graduation-cap fa-2x" aria-hidden="true"></i>
-    </a>
-    
-
-</footer></html>
+</div>
+  </div>
+</article>
+<nav class="band turn" aria-label="More posts"><a href="../../../posts/go/kubernetes/"><span>Older</span> Let&#39;s Go Kubernetes</a><a class="next" href="../../../posts/ethereum/rlp-encoding/"><span>Newer</span> Recursive Linear Prefix (RLP) Encoding</a>
+</nav>
+</main>
+  <footer>
+    <nav aria-label="Elsewhere">
+      <a href="https://github.com/gregdhill" rel="me">GitHub</a>
+      <a href="https://twitter.com/gregorydhill" rel="me">Twitter</a>
+      <a href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+      <a href="../../../posts/index.xml">RSS</a>
+    </nav>
+  </footer>
+</body>
+</html>

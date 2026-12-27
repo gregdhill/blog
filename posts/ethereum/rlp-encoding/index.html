@@ -1,40 +1,53 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-	<meta charset="UTF-8">
-	<meta name="description" content="Interested in Blockchains, Cryptography and Distributed Systems.">
-	<meta name="keywords" content="computer, security, ethical hacker, researcher, inventor, abertay, dundee, edinburgh, machine learning, mathematics, cryptography, blockchains, reverse engineering, linux, programming, scotland, greg hill">
-	<meta name="author" content="Gregory Hill">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Gregory Hill | Recursive Linear Prefix (RLP) Encoding</title>
-	<link href="../../../css/style.css" rel="stylesheet">
-	<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
-	<link rel="apple-touch-icon" sizes="180x180" href="../../../img/apple-touch-icon.png">
-	<link rel="icon" type="image/png" href="../../../img/favicon-32x32.png" sizes="32x32">
-	<link rel="icon" type="image/png" href="../../../img/favicon-16x16.png" sizes="16x16">
-	<link rel="manifest" href="../../../img/manifest.json">
-	<link rel="mask-icon" href="../../../img/safari-pinned-tab.svg" color="#5bbad5">
-	<link rel="shortcut icon" href="../../../img/favicon.ico">
-	<meta name="msapplication-config" content="/img/browserconfig.xml">
-	<meta name="theme-color" content="#ffffff">
-	
-</head><body>
-    <main><div class="post">
-    <div class="post-info">
-        
-        Sep 15, 2019
-        · 564 words
-        · 3 minute read
-        
-    </div>
-
-    <h1 class="post-title">
-        Recursive Linear Prefix (RLP) Encoding
-    </h1>
-
-    <div class="post-tags"><a class="tag" href=../../../tags/ethereum/>#ethereum</a></div>
-
-    <div class="post-body">
-        <p>I was recently tasked with developing a new encoding library for <a href="https://github.com/hyperledger/burrow">Hyperledger Burrow</a>
+<html lang="en-gb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recursive Linear Prefix (RLP) Encoding | Gregory Hill</title>
+  <meta name="description" content="I was recently tasked with developing a new encoding library for Hyperledger Burrow to further interoperability with the broader Ethereum ecosystem. Recursive Linear Prefix (RLP) is a data format used …">
+  <meta name="author" content="Gregory Hill">
+  <meta property="og:title" content="Recursive Linear Prefix (RLP) Encoding">
+  <meta property="og:description" content="I was recently tasked with developing a new encoding library for Hyperledger Burrow to further interoperability with the broader Ethereum ecosystem. Recursive Linear Prefix (RLP) is a data format used …">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gregdhill.xyz/posts/ethereum/rlp-encoding/">
+  <meta property="og:image" content="https://gregdhill.xyz/profile.jpg">
+  <link rel="canonical" href="https://gregdhill.xyz/posts/ethereum/rlp-encoding/">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Gregory Hill" href="../../../posts/index.xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../../fonts/host-grotesk-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../../../css/site.min.0a4dc70190e38da55d8d476874115073ffec27c274e50a035152d7d705aeaab4.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="mark" href="../../../">Gregory Hill</a>
+    <nav aria-label="Main">
+      <a href="../../../ai/">AI</a>
+      <a href="../../../posts/" aria-current="true">Writing</a>
+      <a href="../../../projects/">Projects</a>
+    </nav>
+  </header>
+  <main id="main">
+<article>
+  <header class="title">
+    <h1 style="view-transition-name:p8d47e4b5c6a3368f76f67e594030800b">Recursive Linear Prefix (RLP) Encoding</h1>
+    <p>
+      <span><time datetime="2019-09-15">15 September 2019</time>, 3 minute read</span> <a href="../../../tags/ethereum/">ethereum</a>
+    </p>
+  </header>
+  <div class="band read">
+    <aside><nav aria-label="On this page"><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#history">History</a></li>
+        <li><a href="#internals">Internals</a></li>
+        <li><a href="#examples">Examples</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></nav></aside>
+    <div class="prose"><p>I was recently tasked with developing a new encoding library for <a href="https://github.com/hyperledger/burrow">Hyperledger Burrow</a>
 to further interoperability with the broader Ethereum ecosystem. Recursive Linear Prefix (RLP) is a data format used to store
 state in Ethereum, more precisely it is an algorithm for representing arbitrary data structures in binary form.
 Unlike other serialization techniques however, the output is position dependant in that recovering the original object
@@ -51,36 +64,10 @@ method was chosen, but it is likely to have been devised for space efficiency. T
 <p>As described on the <a href="https://github.com/ethereum/wiki/wiki/RLP">wiki</a>, the input to the encoding function is an &lsquo;item&rsquo;
 which may be a string (byte array) or a list of items. This is evaluated against the following set of conditions in which
 a list is recursively solved for nested strings.</p>
-<table>
-<thead>
-<tr>
-<th>Prefix</th>
-<th>Condition</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>-</td>
-<td>[0x00, 0x7f]</td>
-</tr>
-<tr>
-<td>0x80</td>
-<td>string - 0-55 bytes</td>
-</tr>
-<tr>
-<td>0xb7</td>
-<td>string - &gt; 55 bytes</td>
-</tr>
-<tr>
-<td>0xc0</td>
-<td>list - 0-55 bytes</td>
-</tr>
-<tr>
-<td>0xf7</td>
-<td>list - &gt; 55 bytes</td>
-</tr>
-</tbody>
-</table>
+<div class="scroll"><table>
+  <thead><tr><th>Prefix</th><th>Condition</th></tr></thead>
+  <tbody><tr><td>-</td><td>[0x00, 0x7f]</td></tr><tr><td>0x80</td><td>string - 0-55 bytes</td></tr><tr><td>0xb7</td><td>string - &gt; 55 bytes</td></tr><tr><td>0xc0</td><td>list - 0-55 bytes</td></tr><tr><td>0xf7</td><td>list - &gt; 55 bytes</td></tr></tbody>
+</table></div>
 <blockquote>
 <p>The length of each item is also added to its prefix.</p>
 </blockquote>
@@ -89,36 +76,32 @@ a list is recursively solved for nested strings.</p>
 <code>foo bar</code> to our encoding function. After evaluating the length (including whitespace) as <code>7</code>, which is distinctly
 less that <code>55</code> bytes, we should add the byte with value <code>0x80</code> to the length to give us our prefix <code>0x87</code>. We can then
 append the raw bytes of our input string.</p>
-<pre><code>   f  o  o     b  a  r
+<pre tabindex="0"><code>   f  o  o     b  a  r
 87 66 6f 6f 20 62 61 72
 </code></pre><p>To decode this, our function should first check the prefix. As the value is between <code>[0x80,0xb7)</code> we can subtract <code>0x80</code>
 to get the length and return the string at offset <code>1:8</code>.</p>
 <p>Given the <strong>list</strong> <code>[foo, bar]</code>, we&rsquo;ll start the encoding by taking the item&rsquo;s length plus the byte value <code>0xc0</code>. We can
 then linearly append each string following the process above; each word is of length <code>3</code>, so the prefix is the value <code>0x83</code>.</p>
-<pre><code>[]    {f o  o}    {b a  r}
+<pre tabindex="0"><code>[]    {f o  o}    {b a  r}
 c8 83 66 6f 6f 83 62 61 72
 </code></pre><p>Let&rsquo;s follow this procedure in reverse to decode the output. The first prefix is between <code>[0xc0,0xf7)</code> so we know to construct
 a list object, but at this point it is still unclear what the sub-items may be - we could have arbitrary lists or strings.
 Therefore the simplest approach is to enumerate over the remaining bytes, taking the next prefix (<code>0x83</code>) we can extract the
 first string, leaving us with 4 bytes (including prefix) as specified by the outer prefix. So our recursive function should
 know to continue decoding our second string.</p>
-
-    </div>
-</div></main>
-</body><footer>
-
-    
-    <a class="footer-social" href="https://github.com/gregdhill">
-        <i class="grow fa fa-github fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://twitter.com/gregorydhill">
-        <i class="grow fa fa-twitter fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en">
-        <i class="grow fa fa-graduation-cap fa-2x" aria-hidden="true"></i>
-    </a>
-    
-
-</footer></html>
+</div>
+  </div>
+</article>
+<nav class="band turn" aria-label="More posts"><a href="../../../posts/travel/ipfs_camp_2019/"><span>Older</span> IPFS Camp 2019 (June 27-30)</a><a class="next" href="../../../posts/ethereum/dao/"><span>Newer</span> Decentralized Autonomous Organizations (DAO)</a>
+</nav>
+</main>
+  <footer>
+    <nav aria-label="Elsewhere">
+      <a href="https://github.com/gregdhill" rel="me">GitHub</a>
+      <a href="https://twitter.com/gregorydhill" rel="me">Twitter</a>
+      <a href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+      <a href="../../../posts/index.xml">RSS</a>
+    </nav>
+  </footer>
+</body>
+</html>

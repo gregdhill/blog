@@ -1,40 +1,53 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-	<meta charset="UTF-8">
-	<meta name="description" content="Interested in Blockchains, Cryptography and Distributed Systems.">
-	<meta name="keywords" content="computer, security, ethical hacker, researcher, inventor, abertay, dundee, edinburgh, machine learning, mathematics, cryptography, blockchains, reverse engineering, linux, programming, scotland, greg hill">
-	<meta name="author" content="Gregory Hill">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Gregory Hill | LedgerJS</title>
-	<link href="../../../css/style.css" rel="stylesheet">
-	<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
-	<link rel="apple-touch-icon" sizes="180x180" href="../../../img/apple-touch-icon.png">
-	<link rel="icon" type="image/png" href="../../../img/favicon-32x32.png" sizes="32x32">
-	<link rel="icon" type="image/png" href="../../../img/favicon-16x16.png" sizes="16x16">
-	<link rel="manifest" href="../../../img/manifest.json">
-	<link rel="mask-icon" href="../../../img/safari-pinned-tab.svg" color="#5bbad5">
-	<link rel="shortcut icon" href="../../../img/favicon.ico">
-	<meta name="msapplication-config" content="/img/browserconfig.xml">
-	<meta name="theme-color" content="#ffffff">
-	
-</head><body>
-    <main><div class="post">
-    <div class="post-info">
-        
-        Jul 25, 2020
-        · 586 words
-        · 3 minute read
-        
-    </div>
-
-    <h1 class="post-title">
-        LedgerJS
-    </h1>
-
-    <div class="post-tags"><a class="tag" href=../../../tags/bitcoin/>#bitcoin</a><a class="tag" href=../../../tags/typescript/>#typescript</a></div>
-
-    <div class="post-body">
-        <p>A hardware wallet is a specialized physical device used to store (and <a href="https://en.bitcoin.it/wiki/Deterministic_wallet">derive</a>) your private keys.
+<html lang="en-gb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LedgerJS | Gregory Hill</title>
+  <meta name="description" content="A hardware wallet is a specialized physical device used to store (and derive) your private keys. Some of the most popular products are developed by Ledger and you may be familiar with the Nano series. …">
+  <meta name="author" content="Gregory Hill">
+  <meta property="og:title" content="LedgerJS">
+  <meta property="og:description" content="A hardware wallet is a specialized physical device used to store (and derive) your private keys. Some of the most popular products are developed by Ledger and you may be familiar with the Nano series. …">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gregdhill.xyz/posts/bitcoin/ledger-js/">
+  <meta property="og:image" content="https://gregdhill.xyz/profile.jpg">
+  <link rel="canonical" href="https://gregdhill.xyz/posts/bitcoin/ledger-js/">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Gregory Hill" href="../../../posts/index.xml">
+  <link rel="preload" as="font" type="font/woff2" href="../../../fonts/host-grotesk-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="../../../css/site.min.0a4dc70190e38da55d8d476874115073ffec27c274e50a035152d7d705aeaab4.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="mark" href="../../../">Gregory Hill</a>
+    <nav aria-label="Main">
+      <a href="../../../ai/">AI</a>
+      <a href="../../../posts/" aria-current="true">Writing</a>
+      <a href="../../../projects/">Projects</a>
+    </nav>
+  </header>
+  <main id="main">
+<article>
+  <header class="title">
+    <h1 style="view-transition-name:p590410e3359b57ee46cc133f22ffbcf3">LedgerJS</h1>
+    <p>
+      <span><time datetime="2020-07-25">25 July 2020</time>, 3 minute read</span> <a href="../../../tags/bitcoin/">bitcoin</a> <a href="../../../tags/typescript/">typescript</a>
+    </p>
+  </header>
+  <div class="band read">
+    <aside><nav aria-label="On this page"><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#installation">Installation</a></li>
+        <li><a href="#getting-started">Getting Started</a></li>
+        <li><a href="#signing-a-transaction">Signing a Transaction</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></nav></aside>
+    <div class="prose"><p>A hardware wallet is a specialized physical device used to store (and <a href="https://en.bitcoin.it/wiki/Deterministic_wallet">derive</a>) your private keys.
 Some of the most popular products are developed by <a href="https://www.ledger.com/">Ledger</a> and you may be familiar with the Nano series. They support developing
 custom applications in C (for now, but Rust <a href="https://github.com/LedgerHQ/rust-app-demo">is coming</a>) and the active library is well stocked, both
 <a href="https://github.com/LedgerHQ/app-bitcoin">Bitcoin</a> and <a href="https://github.com/LedgerHQ/app-ethereum">Ethereum</a> have dedicated applications. To build on top of
@@ -44,37 +57,37 @@ and sign a Bitcoin transaction.</p>
 <h2 id="installation">Installation</h2>
 <p>We will assume that the following script is interpreted through the node runtime, but it is also possible to port this to
 client-side JS using one of the <a href="https://github.com/LedgerHQ/ledgerjs#ledgerhqhw-transport-">supported transports</a>.</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">yarn add @ledgerhq/@ledgerhq/hw-transport-node-hid
-yarn add @ledgerhq/hw-app-btc
-</code></pre></div><p>We need a few helper libraries in order to generate the output script later:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">yarn add bitcoinjs-lib
-yarn add bigint-buffer
-</code></pre></div><h2 id="getting-started">Getting Started</h2>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">yarn add @ledgerhq/@ledgerhq/hw-transport-node-hid
+</span></span><span class="line"><span class="cl">yarn add @ledgerhq/hw-app-btc
+</span></span></code></pre></div><p>We need a few helper libraries in order to generate the output script later:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">yarn add bitcoinjs-lib
+</span></span><span class="line"><span class="cl">yarn add bigint-buffer
+</span></span></code></pre></div><h2 id="getting-started">Getting Started</h2>
 <p>Let&rsquo;s create our script as <code>index.ts</code>:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-typescript" data-lang="typescript"><span style="color:#66d9ef">import</span> <span style="color:#a6e22e">Transport</span> <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#39;@ledgerhq/@ledgerhq/hw-transport-node-hid&#39;</span>;
-<span style="color:#66d9ef">import</span> <span style="color:#a6e22e">AppBtc</span> <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#34;@ledgerhq/hw-app-btc&#34;</span>;
-<span style="color:#66d9ef">import</span> <span style="color:#f92672">*</span> <span style="color:#66d9ef">as</span> <span style="color:#a6e22e">bitcoin</span> <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#39;bitcoinjs-lib&#39;</span>;
-<span style="color:#66d9ef">import</span> {<span style="color:#a6e22e">toBufferLE</span>} <span style="color:#66d9ef">from</span> <span style="color:#e6db74">&#39;bigint-buffer&#39;</span>;
-
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">OPEN_TIMEOUT</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">10000</span>;
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">LISTENER_TIMEOUT</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">30000</span>;
-
-<span style="color:#66d9ef">async</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">main() {</span>
-    <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">transport</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">Transport</span>.<span style="color:#a6e22e">create</span>(<span style="color:#a6e22e">OPEN_TIMEOUT</span>, <span style="color:#a6e22e">LISTENER_TIMEOUT</span>);
-    <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">app</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">AppBtc</span>(<span style="color:#a6e22e">transport</span>);
-
-    <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">publicKey</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">app</span>.<span style="color:#a6e22e">getWalletPublicKey</span>(<span style="color:#e6db74">&#34;84&#39;/0&#39;/0&#39;/0/0&#34;</span>, {<span style="color:#a6e22e">format</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#34;bech32&#34;</span>});
-    <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#a6e22e">publicKey</span>.<span style="color:#a6e22e">bitcoinAddress</span>);
-}
-
-<span style="color:#a6e22e">main</span>();
-</code></pre></div><p>Before running this script (using <a href="https://github.com/TypeStrong/ts-node">ts-node</a>) make sure your device
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-typescript" data-lang="typescript"><span class="line"><span class="cl"><span class="kr">import</span> <span class="nx">Transport</span> <span class="kr">from</span> <span class="s1">&#39;@ledgerhq/@ledgerhq/hw-transport-node-hid&#39;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">import</span> <span class="nx">AppBtc</span> <span class="kr">from</span> <span class="s2">&#34;@ledgerhq/hw-app-btc&#34;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">import</span> <span class="o">*</span> <span class="kr">as</span> <span class="nx">bitcoin</span> <span class="kr">from</span> <span class="s1">&#39;bitcoinjs-lib&#39;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">import</span> <span class="p">{</span><span class="nx">toBufferLE</span><span class="p">}</span> <span class="kr">from</span> <span class="s1">&#39;bigint-buffer&#39;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">OPEN_TIMEOUT</span> <span class="o">=</span> <span class="mi">10000</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">LISTENER_TIMEOUT</span> <span class="o">=</span> <span class="mi">30000</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kr">async</span> <span class="kd">function</span> <span class="nx">main() {</span>
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">transport</span> <span class="o">=</span> <span class="k">await</span> <span class="nx">Transport</span><span class="p">.</span><span class="nx">create</span><span class="p">(</span><span class="nx">OPEN_TIMEOUT</span><span class="p">,</span> <span class="nx">LISTENER_TIMEOUT</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">app</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">AppBtc</span><span class="p">(</span><span class="nx">transport</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="kr">const</span> <span class="nx">publicKey</span> <span class="o">=</span> <span class="k">await</span> <span class="nx">app</span><span class="p">.</span><span class="nx">getWalletPublicKey</span><span class="p">(</span><span class="s2">&#34;84&#39;/0&#39;/0&#39;/0/0&#34;</span><span class="p">,</span> <span class="p">{</span><span class="nx">format</span><span class="o">:</span> <span class="s2">&#34;bech32&#34;</span><span class="p">});</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">publicKey</span><span class="p">.</span><span class="nx">bitcoinAddress</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nx">main</span><span class="p">();</span>
+</span></span></code></pre></div><p>Before running this script (using <a href="https://github.com/TypeStrong/ts-node">ts-node</a>) make sure your device
 is connected via USB and the Bitcoin app is open. Unless you have disabled the verification check in the
 settings your device may ask for permission to export the public key for this derivation path.</p>
 <p>The console should print a <a href="https://en.bitcoin.it/wiki/Bech32">Bech32</a> formatted <a href="https://en.bitcoin.it/wiki/Segregated_Witness">SegWit</a>
 address like this:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq
-</code></pre></div><p>For more details on derivation paths or HD wallets in general;</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq
+</span></span></code></pre></div><p>For more details on derivation paths or HD wallets in general;</p>
 <ul>
 <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki">BIP-32</a> - Hierarchical Deterministic (HD) Wallets</li>
 <li><a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki">BIP-39</a> - Mnemonics</li>
@@ -88,56 +101,52 @@ To spend a particular output you need to prove that you are the owner of that ad
 a signature that links your public key.</p>
 <p>Before we can sign a new transaction we first need a valid UTXO. If you are running a
 <a href="https://bitcoin.org/en/full-node">full-node</a> we can fetch the hex using the RPC API:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bitcoin-cli getrawtransaction <span style="color:#e6db74">&#34;mytxid&#34;</span> false <span style="color:#e6db74">&#34;myblockhash&#34;</span>
-</code></pre></div><p>The <a href="https://github.com/Blockstream/esplora">Blockstream Esplora</a> API is also particularly useful
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">bitcoin-cli getrawtransaction <span class="s2">&#34;mytxid&#34;</span> <span class="nb">false</span> <span class="s2">&#34;myblockhash&#34;</span>
+</span></span></code></pre></div><p>The <a href="https://github.com/Blockstream/esplora">Blockstream Esplora</a> API is also particularly useful
 so I published a <a href="https://github.com/interlay/esplora-btc-api">client library</a> in Typescript.</p>
 <p>For now we can copy this into the <code>utxoHex</code> variable below. Also note that we should adjust the <code>txIndex</code>
 to unlock the correct output (there may be multiple).</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-typescript" data-lang="typescript"><span style="color:#66d9ef">const</span> <span style="color:#a6e22e">utxoHex</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;*****&#34;</span>;
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">txIndex</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>;
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">inTx</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">app</span>.<span style="color:#a6e22e">splitTransaction</span>(<span style="color:#a6e22e">utxoHex</span>, <span style="color:#66d9ef">true</span>, <span style="color:#66d9ef">false</span>);
-</code></pre></div><p>Finally, let&rsquo;s construct and sign our new transaction to pay <code>100</code> satoshis to the <code>recipient</code>:</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-typescript" data-lang="typescript"><span style="color:#66d9ef">const</span> <span style="color:#a6e22e">amount</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">100</span>;
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">recipient</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;*****&#34;</span>;
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">payment</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">bitcoin</span>.<span style="color:#a6e22e">payments</span>.<span style="color:#a6e22e">p2wpkh</span>({ <span style="color:#a6e22e">address</span>: <span style="color:#66d9ef">recipient</span> });
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">outputScriptHex</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">app</span>.<span style="color:#a6e22e">serializeTransactionOutputs</span>({
-    <span style="color:#a6e22e">version</span>: <span style="color:#66d9ef">Buffer.from</span>(<span style="color:#e6db74">&#34;01000000&#34;</span>, <span style="color:#e6db74">&#39;hex&#39;</span>),
-    <span style="color:#a6e22e">inputs</span><span style="color:#f92672">:</span> [],
-    <span style="color:#a6e22e">outputs</span><span style="color:#f92672">:</span> [{
-        <span style="color:#a6e22e">amount</span>: <span style="color:#66d9ef">toBufferLE</span>(<span style="color:#a6e22e">BigInt</span>(<span style="color:#a6e22e">amount</span>), <span style="color:#ae81ff">8</span>),
-        <span style="color:#a6e22e">script</span>: <span style="color:#66d9ef">payment.output</span><span style="color:#f92672">!</span>,
-    }]
-}).<span style="color:#a6e22e">toString</span>(<span style="color:#e6db74">&#39;hex&#39;</span>);
-
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">result</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">app</span>.<span style="color:#a6e22e">createPaymentTransactionNew</span>({
-    <span style="color:#a6e22e">inputs</span><span style="color:#f92672">:</span> [[<span style="color:#a6e22e">inTx</span>, <span style="color:#a6e22e">txIndex</span>, <span style="color:#66d9ef">undefined</span>, <span style="color:#66d9ef">undefined</span>]],
-    <span style="color:#a6e22e">associatedKeysets</span><span style="color:#f92672">:</span> [ <span style="color:#e6db74">&#34;84&#39;/0&#39;/0&#39;/0/0&#34;</span> ],
-    <span style="color:#a6e22e">outputScriptHex</span>,
-    <span style="color:#a6e22e">segwit</span>: <span style="color:#66d9ef">true</span>,
-    <span style="color:#a6e22e">sigHashType</span>: <span style="color:#66d9ef">1</span>,
-    <span style="color:#a6e22e">additionals</span><span style="color:#f92672">:</span> [<span style="color:#e6db74">&#34;bitcoin&#34;</span>, <span style="color:#e6db74">&#34;bech32&#34;</span>],
-});
-<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">tx</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">bitcoin</span>.<span style="color:#a6e22e">Transaction</span>.<span style="color:#a6e22e">fromHex</span>(<span style="color:#a6e22e">result</span>);
-<span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#a6e22e">tx</span>.<span style="color:#a6e22e">toHex</span>());
-</code></pre></div><p>If you accepted the prompts on your device the console should display the signed
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-typescript" data-lang="typescript"><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">utxoHex</span> <span class="o">=</span> <span class="s2">&#34;*****&#34;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">txIndex</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">inTx</span> <span class="o">=</span> <span class="nx">app</span><span class="p">.</span><span class="nx">splitTransaction</span><span class="p">(</span><span class="nx">utxoHex</span><span class="p">,</span> <span class="kc">true</span><span class="p">,</span> <span class="kc">false</span><span class="p">);</span>
+</span></span></code></pre></div><p>Finally, let&rsquo;s construct and sign our new transaction to pay <code>100</code> satoshis to the <code>recipient</code>:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-typescript" data-lang="typescript"><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">amount</span> <span class="o">=</span> <span class="mi">100</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">recipient</span> <span class="o">=</span> <span class="s2">&#34;*****&#34;</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">payment</span> <span class="o">=</span> <span class="nx">bitcoin</span><span class="p">.</span><span class="nx">payments</span><span class="p">.</span><span class="nx">p2wpkh</span><span class="p">({</span> <span class="nx">address</span>: <span class="kt">recipient</span> <span class="p">});</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">outputScriptHex</span> <span class="o">=</span> <span class="nx">app</span><span class="p">.</span><span class="nx">serializeTransactionOutputs</span><span class="p">({</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">version</span>: <span class="kt">Buffer.from</span><span class="p">(</span><span class="s2">&#34;01000000&#34;</span><span class="p">,</span> <span class="s1">&#39;hex&#39;</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">inputs</span><span class="o">:</span> <span class="p">[],</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">outputs</span><span class="o">:</span> <span class="p">[{</span>
+</span></span><span class="line"><span class="cl">        <span class="nx">amount</span>: <span class="kt">toBufferLE</span><span class="p">(</span><span class="nx">BigInt</span><span class="p">(</span><span class="nx">amount</span><span class="p">),</span> <span class="mi">8</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">        <span class="nx">script</span>: <span class="kt">payment.output</span><span class="o">!</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}]</span>
+</span></span><span class="line"><span class="cl"><span class="p">}).</span><span class="nx">toString</span><span class="p">(</span><span class="s1">&#39;hex&#39;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">result</span> <span class="o">=</span> <span class="k">await</span> <span class="nx">app</span><span class="p">.</span><span class="nx">createPaymentTransactionNew</span><span class="p">({</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">inputs</span><span class="o">:</span> <span class="p">[[</span><span class="nx">inTx</span><span class="p">,</span> <span class="nx">txIndex</span><span class="p">,</span> <span class="kc">undefined</span><span class="p">,</span> <span class="kc">undefined</span><span class="p">]],</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">associatedKeysets</span><span class="o">:</span> <span class="p">[</span> <span class="s2">&#34;84&#39;/0&#39;/0&#39;/0/0&#34;</span> <span class="p">],</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">outputScriptHex</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">segwit</span>: <span class="kt">true</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">sigHashType</span>: <span class="kt">1</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nx">additionals</span><span class="o">:</span> <span class="p">[</span><span class="s2">&#34;bitcoin&#34;</span><span class="p">,</span> <span class="s2">&#34;bech32&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl"><span class="p">});</span>
+</span></span><span class="line"><span class="cl"><span class="kr">const</span> <span class="nx">tx</span> <span class="o">=</span> <span class="nx">bitcoin</span><span class="p">.</span><span class="nx">Transaction</span><span class="p">.</span><span class="nx">fromHex</span><span class="p">(</span><span class="nx">result</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">tx</span><span class="p">.</span><span class="nx">toHex</span><span class="p">());</span>
+</span></span></code></pre></div><p>If you accepted the prompts on your device the console should display the signed
 transaction hex. We can now broadcast this through an RPC or REST API.</p>
-
-    </div>
-</div></main>
-</body><footer>
-
-    
-    <a class="footer-social" href="https://github.com/gregdhill">
-        <i class="grow fa fa-github fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://twitter.com/gregorydhill">
-        <i class="grow fa fa-twitter fa-2x" aria-hidden="true"></i>
-    </a>
-    
-    <a class="footer-social" href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en">
-        <i class="grow fa fa-graduation-cap fa-2x" aria-hidden="true"></i>
-    </a>
-    
-
-</footer></html>
+</div>
+  </div>
+</article>
+<nav class="band turn" aria-label="More posts"><a href="../../../posts/cosmos/interchain/"><span>Older</span> Interchain Standards</a><a class="next" href="../../../posts/bitcoin/bip47/"><span>Newer</span> BIP47: TL;DR</a>
+</nav>
+</main>
+  <footer>
+    <nav aria-label="Elsewhere">
+      <a href="https://github.com/gregdhill" rel="me">GitHub</a>
+      <a href="https://twitter.com/gregorydhill" rel="me">Twitter</a>
+      <a href="https://scholar.google.co.uk/citations?user=OoKiidsAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+      <a href="../../../posts/index.xml">RSS</a>
+    </nav>
+  </footer>
+</body>
+</html>

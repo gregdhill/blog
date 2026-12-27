@@ -1,21 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>go on </title>
-    <link>/tags/go/</link>
-    <description>Recent content in go on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sat, 27 Apr 2019 00:00:00 +0000</lastBuildDate><atom:link href="/tags/go/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Let&#39;s Go Kubernetes</title>
-      <link>/posts/go/kubernetes/</link>
-      <pubDate>Sat, 27 Apr 2019 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/go/kubernetes/</guid>
-      <description>Welcome to the first post from what will hopefully become a series on my adventures with Go! I&amp;rsquo;m really lucky to be able to experiment with some super awesome technologies which I will endeavour to write about more, so if you find this post helpful please let me know on twitter!
-If you&amp;rsquo;re new to Go, follow the getting started docs. You&amp;rsquo;ll also need to configure access to a Kubernetes cluster, or install Minikube - a single local node.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Go on Gregory Hill</title>
+		<link>https://gregdhill.xyz/tags/go/</link>
+		<description>Recent content in Go on Gregory Hill</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 27 Apr 2019 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gregdhill.xyz/tags/go/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Let&#39;s Go Kubernetes</title>
+				<link>https://gregdhill.xyz/posts/go/kubernetes/</link>
+				<pubDate>Sat, 27 Apr 2019 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/go/kubernetes/</guid>
+				<description>&lt;p&gt;Welcome to the first post from what will hopefully become a series on my adventures with Go! I&amp;rsquo;m really lucky to be able to experiment with some super awesome&#xA;technologies which I will endeavour to write about more, so if you find this post helpful please let me know on &lt;a href=&#34;https://twitter.com/gregorydhill&#34;&gt;twitter&lt;/a&gt;!&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;../../img/kubernetes.png&#34; alt=&#34;Kubernetes Logo&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;If you&amp;rsquo;re new to Go, follow the &lt;a href=&#34;https://golang.org/doc/install&#34;&gt;getting started docs&lt;/a&gt;. You&amp;rsquo;ll also need to configure access to a Kubernetes cluster,&#xA;or install &lt;a href=&#34;https://kubernetes.io/docs/setup/minikube/&#34;&gt;Minikube&lt;/a&gt; - a single local node. In the process of setting this up you will likely install&#xA;&lt;code&gt;kubectl&lt;/code&gt;, though not strictly necessary for this introduction, I would first recommend you explore what it can do. Well known developer, Kelsey Hightower -&#xA;co-author of &amp;ldquo;&lt;a href=&#34;http://shop.oreilly.com/product/0636920043874.do&#34;&gt;Kubernetes: Up and Running&lt;/a&gt;&amp;rdquo; - famously coined this particular tool as the &lt;a href=&#34;https://twitter.com/kelseyhightower/status/1070413458045202433&#34;&gt;new SSH&lt;/a&gt;.&#xA;It is the main gateway into the world of container orchestration, and before continuing with this post I highly recommend exploring what it can do as it&#xA;underpins a lot of what we are going to talk about. I also encourage you to learn the distinctions between common Kubernetes object types, as some of the&#xA;terminology that follows may prove unfamiliar.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

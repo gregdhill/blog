@@ -1,20 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>typescript on </title>
-    <link>/tags/typescript/</link>
-    <description>Recent content in typescript on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sat, 25 Jul 2020 00:00:00 +0000</lastBuildDate><atom:link href="/tags/typescript/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>LedgerJS</title>
-      <link>/posts/bitcoin/ledger-js/</link>
-      <pubDate>Sat, 25 Jul 2020 00:00:00 +0000</pubDate>
-      
-      <guid>/posts/bitcoin/ledger-js/</guid>
-      <description>A hardware wallet is a specialized physical device used to store (and derive) your private keys. Some of the most popular products are developed by Ledger and you may be familiar with the Nano series. They support developing custom applications in C (for now, but Rust is coming) and the active library is well stocked, both Bitcoin and Ethereum have dedicated applications. To build on top of these we need to speak through the application protocol data unit (APDU) - for which Bitcoin has a technical specification.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Typescript on Gregory Hill</title>
+		<link>https://gregdhill.xyz/tags/typescript/</link>
+		<description>Recent content in Typescript on Gregory Hill</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 25 Jul 2020 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://gregdhill.xyz/tags/typescript/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>LedgerJS</title>
+				<link>https://gregdhill.xyz/posts/bitcoin/ledger-js/</link>
+				<pubDate>Sat, 25 Jul 2020 00:00:00 +0000</pubDate>
+				<guid>https://gregdhill.xyz/posts/bitcoin/ledger-js/</guid>
+				<description>&lt;p&gt;A hardware wallet is a specialized physical device used to store (and &lt;a href=&#34;https://en.bitcoin.it/wiki/Deterministic_wallet&#34;&gt;derive&lt;/a&gt;) your private keys.&#xA;Some of the most popular products are developed by &lt;a href=&#34;https://www.ledger.com/&#34;&gt;Ledger&lt;/a&gt; and you may be familiar with the Nano series. They support developing&#xA;custom applications in C (for now, but Rust &lt;a href=&#34;https://github.com/LedgerHQ/rust-app-demo&#34;&gt;is coming&lt;/a&gt;) and the active library is well stocked, both&#xA;&lt;a href=&#34;https://github.com/LedgerHQ/app-bitcoin&#34;&gt;Bitcoin&lt;/a&gt; and &lt;a href=&#34;https://github.com/LedgerHQ/app-ethereum&#34;&gt;Ethereum&lt;/a&gt; have dedicated applications. To build on top of&#xA;these we need to speak through the application protocol data unit (APDU) - for which Bitcoin has a &lt;a href=&#34;https://blog.ledger.com/btchip-doc/bitcoin-technical-beta.html&#34;&gt;technical specification&lt;/a&gt;.&#xA;There are also some high-level libraries that simplify this task and in this post I will give an example of how we can use the JS/TS API to read your public keys&#xA;and sign a Bitcoin transaction.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
